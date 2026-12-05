@@ -589,12 +589,14 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
         'from-amber-500 to-orange-600', 'from-sky-500 to-blue-600'];
     const avatarColor = avatarColors[initial.charCodeAt(0) % avatarColors.length];
 
+    const isPosTerminal = pathname === '/dashboard/pos';
+
     return (
         <SettingsProvider>
             <div className="min-h-screen bg-[#f0f5f4] font-sans">
 
                 {/* ── SIDEBAR ── */}
-                {!isWaiter && (
+                {!isWaiter && !isPosTerminal && (
                     <>
                         {/* Floating Edge Collapse Toggle - Never hidden, always accessible on sidebar border */}
                         <button
@@ -810,7 +812,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
                 {/* ── MAIN CONTENT ── */}
                 <main
                     style={{
-                        marginLeft: isWaiter ? 0 : collapsed ? '68px' : '256px',
+                        marginLeft: (isWaiter || isPosTerminal) ? 0 : collapsed ? '68px' : '256px',
                         transition: 'margin-left 0.25s ease',
                         minHeight: '100vh',
                     }}

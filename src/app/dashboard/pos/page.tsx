@@ -436,6 +436,95 @@ const getDishImage = (name: string, category?: string, photo?: string): string =
     return '/images/food/default_dish.jpg';
 };
 
+// Clean Vector SVG Icons for Modern Dark POS Shell
+const PosSvg = {
+    cartBrand: (
+        <svg className="w-4 h-4 text-[#22c55e]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+            <path strokeLinecap="round" strokeLinejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+        </svg>
+    ),
+    till: (
+        <svg className="w-3.5 h-3.5 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+            <path strokeLinecap="round" strokeLinejoin="round" d="M9 7h6m-6 4h6m-9 8h12a2 2 0 002-2V7a2 2 0 00-2-2H6a2 2 0 00-2 2v10a2 2 0 002 2z" />
+        </svg>
+    ),
+    user: (
+        <svg className="w-3.5 h-3.5 text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+            <path strokeLinecap="round" strokeLinejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+        </svg>
+    ),
+    moon: (
+        <svg className="w-3.5 h-3.5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+            <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z" />
+        </svg>
+    ),
+    sun: (
+        <svg className="w-3.5 h-3.5 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+            <path strokeLinecap="round" strokeLinejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+        </svg>
+    ),
+    clock: (
+        <svg className="w-3.5 h-3.5 text-sky-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+            <path strokeLinecap="round" strokeLinejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+        </svg>
+    ),
+    search: (
+        <svg className="w-4 h-4 text-slate-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+            <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+        </svg>
+    ),
+    posRail: (
+        <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+            <path strokeLinecap="round" strokeLinejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+        </svg>
+    ),
+    tableRail: (
+        <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+            <path strokeLinecap="round" strokeLinejoin="round" d="M4 10h16M6 10v8m12-8v8M8 6h8" />
+        </svg>
+    ),
+    billsRail: (
+        <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+            <path strokeLinecap="round" strokeLinejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+        </svg>
+    ),
+    kitchenRail: (
+        <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+            <path strokeLinecap="round" strokeLinejoin="round" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
+        </svg>
+    ),
+    pendingRail: (
+        <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+            <path strokeLinecap="round" strokeLinejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+    ),
+    mergeRail: (
+        <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+            <path strokeLinecap="round" strokeLinejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+        </svg>
+    ),
+    customersRail: (
+        <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+            <path strokeLinecap="round" strokeLinejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+        </svg>
+    ),
+    stockRail: (
+        <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+            <path strokeLinecap="round" strokeLinejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+        </svg>
+    ),
+    reportsRail: (
+        <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+            <path strokeLinecap="round" strokeLinejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+        </svg>
+    ),
+    cartEmpty: (
+        <svg className="w-7 h-7 text-slate-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+            <path strokeLinecap="round" strokeLinejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+        </svg>
+    ),
+};
+
 // Cyber Theme Product Card Component
 const CyberProductCard = ({
     product,
@@ -459,57 +548,52 @@ const CyberProductCard = ({
                 }
             }}
             disabled={isOutOfStock}
-            className={`group text-left bg-[#0c161e] border border-[#162a2e] hover:border-[#00e676]/70 rounded-2xl overflow-hidden cursor-pointer transition-all duration-200 hover:-translate-y-1 hover:shadow-[0_8px_25px_rgba(0,0,0,0.6)] flex flex-col justify-between relative ${
-                isOutOfStock ? 'opacity-40 cursor-not-allowed grayscale' : ''
-            }`}
+            className={`group text-left bg-[#161d26] border border-[#242e3d] hover:border-[#10b981]/75 rounded-xl overflow-hidden cursor-pointer transition-all duration-150 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/50 flex flex-col justify-between relative ${
+                isOutOfStock ? 'opacity-45 cursor-not-allowed grayscale' : ''
+            } ${cartQty > 0 ? 'ring-1 ring-[#10b981]/60 border-[#10b981]/70' : ''}`}
         >
-            <div className="h-28 sm:h-32 w-full relative overflow-hidden bg-black/50">
+            <div className="h-28 sm:h-32 w-full relative overflow-hidden bg-[#11161d]">
                 <img
                     src={dishImg}
                     alt={product.name}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                     loading="lazy"
                     onError={(e) => {
                         (e.target as HTMLImageElement).src = '/images/food/default_dish.jpg';
                     }}
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0c161e] via-transparent to-black/30 pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#161d26] via-[#161d26]/20 to-transparent pointer-events-none" />
 
-                <div className="absolute top-2 right-2">
-                    {isOutOfStock ? (
-                        <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-red-950/80 text-red-400 border border-red-500/40 backdrop-blur-md flex items-center gap-1 shadow-sm">
-                            <span className="w-1.5 h-1.5 rounded-full bg-red-500" />
-                            Sold Out
-                        </span>
-                    ) : isLowStock ? (
-                        <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-950/80 text-amber-300 border border-amber-500/40 backdrop-blur-md flex items-center gap-1 shadow-sm animate-pulse">
-                            <span className="w-1.5 h-1.5 rounded-full bg-amber-400" />
-                            {product.stock} Left
-                        </span>
-                    ) : (
-                        <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-950/80 text-[#00e676] border border-[#00e676]/40 backdrop-blur-md flex items-center gap-1 shadow-sm">
-                            <span className="w-1.5 h-1.5 rounded-full bg-[#00e676]" />
-                            In Stock
-                        </span>
-                    )}
-                </div>
+                {(isOutOfStock || isLowStock) && (
+                    <div className="absolute top-2 right-2">
+                        {isOutOfStock ? (
+                            <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-rose-950/90 text-rose-300 border border-rose-500/40 backdrop-blur-sm">
+                                Sold Out
+                            </span>
+                        ) : (
+                            <span className="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-amber-950/90 text-amber-300 border border-amber-500/40 backdrop-blur-sm">
+                                {product.stock} left
+                            </span>
+                        )}
+                    </div>
+                )}
 
                 {cartQty > 0 && (
-                    <div className="absolute top-2 left-2 px-2 py-0.5 rounded-full text-[11px] font-black bg-[#00e676] text-black shadow-lg shadow-[#00e676]/50 flex items-center gap-1">
+                    <div className="absolute top-2 left-2 px-2 py-0.5 rounded-full text-[11px] font-bold bg-[#10b981] text-white shadow-md flex items-center gap-1">
                         <span>x{cartQty}</span>
                     </div>
                 )}
             </div>
 
-            <div className="p-2.5 sm:p-3 flex flex-col justify-between flex-1 gap-1">
-                <p className="font-bold text-xs sm:text-sm text-white group-hover:text-[#00e676] transition-colors leading-tight line-clamp-1">
+            <div className="px-2.5 pt-1.5 pb-2.5 flex flex-col justify-between flex-1 gap-1">
+                <p className="font-semibold text-[12.5px] text-slate-100 group-hover:text-[#34d399] transition-colors leading-snug line-clamp-1">
                     {product.name}
                 </p>
-                <div className="flex items-center justify-between pt-1">
-                    <span className="text-xs sm:text-sm font-extrabold text-[#00e676] font-mono tracking-tight">
+                <div className="flex items-center justify-between pt-0.5">
+                    <span className="text-[12.5px] font-bold text-[#22c55e] tracking-tight tabular-nums">
                         KSh {Number(product.price).toLocaleString('en-KE', { minimumFractionDigits: 2 })}
                     </span>
-                    <span className="text-[10px] font-bold text-gray-500">
+                    <span className="text-[10.5px] font-medium text-slate-400">
                         {product.stock > 0 ? `${product.stock} ready` : ''}
                     </span>
                 </div>
@@ -537,17 +621,17 @@ const CyberCartItemRow = ({
     onEditDiscount: () => void;
 }) => {
     const itemTotal = (item.price * item.qty) - (item.discount || 0);
-    const dishImg = getDishImage(item.name, item.category);
+    const dishImg = getDishImage(item.name, item.category, item.photo);
 
     return (
-        <div className="bg-[#0e1721] rounded-xl p-2.5 border border-[#162a2e] hover:border-[#00e676]/30 transition-all space-y-1.5">
+        <div className="bg-[#161d26] rounded-xl p-2.5 border border-[#242e3d] hover:border-[#10b981]/40 transition-all space-y-1.5">
             {/* Main Item Line */}
             <div className="flex items-center gap-2">
-                <span className="text-xs font-bold text-gray-500 w-4 text-center shrink-0">
+                <span className="text-[11px] font-semibold text-slate-500 w-4 text-center shrink-0">
                     {index}
                 </span>
 
-                <div className="w-10 h-10 rounded-lg overflow-hidden shrink-0 bg-black/40 border border-white/5">
+                <div className="w-9 h-9 rounded-lg overflow-hidden shrink-0 bg-[#0f141b] border border-[#242e3d]">
                     <img
                         src={dishImg}
                         alt={item.name}
@@ -559,27 +643,27 @@ const CyberCartItemRow = ({
                 </div>
 
                 <div className="flex-1 min-w-0">
-                    <h4 className="font-bold text-white text-xs leading-tight truncate">
+                    <h4 className="font-semibold text-slate-100 text-xs leading-tight truncate">
                         {item.name}
                     </h4>
-                    <p className="text-[11px] font-mono text-[#00e676]/80 font-bold mt-0.5">
+                    <p className="text-[11px] text-[#22c55e] font-semibold mt-0.5 tabular-nums">
                         KSh {Number(item.price).toFixed(2)}
                     </p>
                 </div>
 
                 {/* Touch Stepper */}
-                <div className="flex items-center gap-1 bg-[#132029] p-0.5 rounded-lg border border-white/5 shrink-0">
+                <div className="flex items-center gap-1 bg-[#10151c] p-0.5 rounded-lg border border-[#242e3d] shrink-0">
                     <button
                         onClick={() => {
                             onDecrease();
                             playPOSChime('click');
                         }}
-                        className="w-6 h-6 rounded bg-[#1a2b37] hover:bg-[#22394a] text-gray-200 font-bold text-xs flex items-center justify-center transition-all"
+                        className="w-6 h-6 rounded bg-[#1b2430] hover:bg-[#253141] text-slate-200 font-bold text-xs flex items-center justify-center transition-all"
                         title="Decrease"
                     >
                         −
                     </button>
-                    <span className="font-mono font-black text-xs text-white min-w-[20px] text-center">
+                    <span className="font-mono font-bold text-xs text-white min-w-[20px] text-center">
                         {item.qty}
                     </span>
                     <button
@@ -587,7 +671,7 @@ const CyberCartItemRow = ({
                             onIncrease();
                             playPOSChime('click');
                         }}
-                        className="w-6 h-6 rounded bg-[#00e676] hover:bg-[#00c853] text-black font-black text-xs flex items-center justify-center transition-all shadow-sm"
+                        className="w-6 h-6 rounded bg-[#10b981] hover:bg-[#059669] text-white font-bold text-xs flex items-center justify-center transition-all shadow-sm"
                         title="Increase"
                     >
                         +
@@ -595,8 +679,8 @@ const CyberCartItemRow = ({
                 </div>
 
                 {/* Line Total */}
-                <div className="text-right shrink-0 min-w-[55px]">
-                    <p className="font-mono font-black text-xs text-white">
+                <div className="text-right shrink-0 min-w-[56px]">
+                    <p className="font-semibold text-xs text-white tabular-nums">
                         {itemTotal.toFixed(2)}
                     </p>
                 </div>
@@ -607,10 +691,10 @@ const CyberCartItemRow = ({
                         onRemove();
                         playPOSChime('void');
                     }}
-                    className="w-7 h-7 rounded-lg bg-red-950/40 hover:bg-red-600 text-red-400 hover:text-white transition-all flex items-center justify-center text-xs shrink-0 border border-red-500/20"
+                    className="w-6 h-6 rounded-lg bg-rose-950/40 hover:bg-rose-600 text-rose-400 hover:text-white transition-all flex items-center justify-center text-[11px] shrink-0 border border-rose-500/20"
                     title="Remove Item"
                 >
-                    🗑️
+                    ✕
                 </button>
             </div>
 
@@ -621,16 +705,16 @@ const CyberCartItemRow = ({
                         onEditNotes();
                         playPOSChime('click');
                     }}
-                    className="flex items-center gap-1.5 text-[10px] text-amber-300 bg-amber-950/40 border border-amber-500/30 px-2 py-0.5 rounded-lg cursor-pointer hover:bg-amber-950/70 transition-all ml-6"
+                    className="flex items-center gap-1.5 text-[10px] text-amber-300 bg-amber-950/35 border border-amber-500/30 px-2 py-0.5 rounded-lg cursor-pointer hover:bg-amber-950/60 transition-all ml-6"
                     title="Click to edit kitchen note"
                 >
                     <span className="shrink-0">📝</span>
-                    <span className="truncate font-semibold">{item.notes}</span>
+                    <span className="truncate font-medium">{item.notes}</span>
                 </div>
             )}
 
             {/* Quick Action Buttons for Cart Item */}
-            <div className="flex items-center justify-between pt-1 border-t border-white/5 ml-6">
+            <div className="flex items-center justify-between pt-1 border-t border-[#202937] ml-6">
                 <div className="flex items-center gap-1.5">
                     <button
                         type="button"
@@ -638,10 +722,10 @@ const CyberCartItemRow = ({
                             onEditNotes();
                             playPOSChime('click');
                         }}
-                        className={`px-2 py-0.5 rounded-lg text-[10px] font-bold transition-all flex items-center gap-1 border ${
+                        className={`px-2 py-0.5 rounded-md text-[10px] font-medium transition-all flex items-center gap-1 border ${
                             item.notes
-                                ? 'bg-amber-500/20 text-amber-300 border-amber-500/50 hover:bg-amber-500/30'
-                                : 'bg-[#132029] text-gray-300 border-white/10 hover:text-[#00e676] hover:border-[#00e676]/40 hover:bg-[#1a2b37]'
+                                ? 'bg-amber-500/15 text-amber-300 border-amber-500/40 hover:bg-amber-500/25'
+                                : 'bg-[#11161d] text-slate-300 border-[#263140] hover:text-[#34d399] hover:border-[#10b981]/40'
                         }`}
                         title="Special Kitchen Note"
                     >
@@ -655,7 +739,7 @@ const CyberCartItemRow = ({
                             onEditDiscount();
                             playPOSChime('click');
                         }}
-                        className="px-2 py-0.5 rounded-lg text-[10px] font-bold transition-all flex items-center gap-1 bg-[#132029] text-gray-300 border border-white/10 hover:text-[#00e676] hover:border-[#00e676]/40 hover:bg-[#1a2b37]"
+                        className="px-2 py-0.5 rounded-md text-[10px] font-medium transition-all flex items-center gap-1 bg-[#11161d] text-slate-300 border border-[#263140] hover:text-[#34d399] hover:border-[#10b981]/40"
                         title="Item Discount"
                     >
                         <span>🏷️</span>
@@ -664,8 +748,8 @@ const CyberCartItemRow = ({
                 </div>
 
                 {item.discount > 0 && (
-                    <span className="text-[10px] font-bold text-emerald-400 font-mono">
-                        -Ksh {item.discount.toFixed(2)}
+                    <span className="text-[10px] font-semibold text-[#22c55e] tabular-nums">
+                        -KSh {item.discount.toFixed(2)}
                     </span>
                 )}
             </div>
@@ -2761,6 +2845,8 @@ export default function POSPage() {
     const [tableNo, setTableNo] = useState('');
     const [showTaxInfo, setShowTaxInfo] = useState<boolean>(true);
     const [isFullscreen, setIsFullscreen] = useState(false);
+    const [showCartOptionsMenu, setShowCartOptionsMenu] = useState(false);
+    const [showMoreActionsMenu, setShowMoreActionsMenu] = useState(false);
 
     // ─── USER ROLE ACCESS CONTROL ───
     const [isWaiterUser, setIsWaiterUser] = useState<boolean>(() => {
@@ -6452,108 +6538,227 @@ export default function POSPage() {
                 </div>
             )}
 
-            <div className={`flex w-full h-[calc(100vh-64px)] max-h-screen overflow-hidden bg-gray-100 ${isFullscreen ? 'fixed inset-0 z-50 h-screen w-screen m-0' : '-m-6'}`}>
+            <div className={`flex w-full h-screen max-h-screen overflow-hidden ${(posTheme as string) === 'cyber' ? 'bg-[#0e1319]' : 'bg-gray-100'} ${isFullscreen ? 'fixed inset-0 z-50 h-screen w-screen m-0' : ''}`}>
                 {/* ========================================================================= */}
-                {/* CYBER EMERALD ULTRA POS (EXACT MATCH TO REFERENCE SCREENSHOT) */}
+                {/* CYBER EMERALD ULTRA POS (REFINED DARK HOTEL TERMINAL THEME) */}
                 {/* ========================================================================= */}
                 {(posTheme as string) === 'cyber' ? (
-                    <div className="flex flex-col w-full h-full overflow-hidden bg-[#05090d] text-white font-sans select-none">
+                    <div className="flex flex-col w-full h-full overflow-hidden bg-[#0e1319] text-slate-100 font-sans select-none">
                         {/* 1. TOP HEADER BAR */}
-                        <header className="h-[52px] px-3.5 bg-[#080e14] border-b border-[#142226] flex items-center justify-between shrink-0">
-                            {/* Logo & Solution Subtitle */}
-                            <div className="flex items-center gap-2.5">
-                                <div className="w-9 h-9 rounded-xl bg-[#00e676]/15 border border-[#00e676]/50 flex items-center justify-center text-lg text-[#00e676] shadow-[0_0_12px_rgba(0,230,118,0.25)]">
-                                    🛒
-                                </div>
-                                <div>
-                                    <div className="flex items-center gap-1.5 leading-none">
-                                        <span className="text-base font-black text-white tracking-tight">AlphaPlus</span>
-                                        <span className="text-base font-black text-[#00e676]">POS</span>
+                        <header className="h-[52px] px-3.5 bg-[#12171e] border-b border-[#1f2937] flex items-center justify-between shrink-0 gap-3">
+                            {/* Left: Brand Identity + Subtle Quick Terminal Controls */}
+                            <div className="flex items-center gap-3">
+                                <div
+                                    onClick={() => {
+                                        if (!verifyPosAccess('pos_home_dashboard', 'Home Dashboard')) return;
+                                        window.location.href = '/dashboard';
+                                    }}
+                                    className="flex items-center gap-2.5 cursor-pointer group"
+                                    title="Back to Main Dashboard"
+                                >
+                                    <div className="w-8 h-8 rounded-lg bg-[#17202b] border border-[#263344] group-hover:border-[#10b981]/60 flex items-center justify-center transition-colors">
+                                        {PosSvg.cartBrand}
                                     </div>
-                                    <p className="text-[10px] font-semibold text-gray-400 mt-0.5 leading-none">
-                                        Restaurant & Hotel Solution
-                                    </p>
+                                    <div>
+                                        <div className="flex items-center gap-1 leading-none">
+                                            <span className="text-sm sm:text-[15px] font-bold text-white tracking-tight">AlphaPlus</span>
+                                            <span className="text-sm sm:text-[15px] font-bold text-[#22c55e]">POS</span>
+                                        </div>
+                                        <div className="flex items-center gap-1.5 mt-0.5 leading-none">
+                                            <span className="w-1.5 h-1.5 rounded-full bg-[#22c55e] animate-pulse" />
+                                            <span className="text-[10px] font-medium text-[#22c55e]">Online</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                {/* Compact Subtle Utility Controls (Zero Clutter) */}
+                                <div className="hidden lg:flex items-center gap-1 pl-2 border-l border-[#1f2937]">
+                                    <button
+                                        type="button"
+                                        onClick={() => {
+                                            if (!verifyPosAccess('pos_home_dashboard', 'Home Dashboard')) return;
+                                            window.location.href = '/dashboard';
+                                        }}
+                                        className="w-7 h-7 rounded-lg text-slate-400 hover:text-white hover:bg-[#1a222d] flex items-center justify-center transition-colors text-xs"
+                                        title="Dashboard Home"
+                                    >
+                                        <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+                                            <path strokeLinecap="round" strokeLinejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                                        </svg>
+                                    </button>
+                                    <button
+                                        type="button"
+                                        onClick={() => toggleTheme('classic')}
+                                        className="w-7 h-7 rounded-lg text-slate-400 hover:text-amber-300 hover:bg-[#1a222d] flex items-center justify-center transition-colors text-xs"
+                                        title="Switch to Classic Light Theme"
+                                    >
+                                        {PosSvg.sun}
+                                    </button>
+                                    <button
+                                        type="button"
+                                        onClick={() => {
+                                            if (!verifyPosAccess('pos_shortcuts_view', 'Keyboard Shortcuts')) return;
+                                            setShowShortcutsModal(true);
+                                        }}
+                                        className="w-7 h-7 rounded-lg text-slate-400 hover:text-white hover:bg-[#1a222d] flex items-center justify-center transition-colors text-[10px] font-mono font-bold"
+                                        title="Keyboard Shortcuts [F1]"
+                                    >
+                                        F1
+                                    </button>
+                                    <button
+                                        type="button"
+                                        onClick={() => {
+                                            setSoundEnabled(!soundEnabled);
+                                            toast(soundEnabled ? 'Audio Muted' : 'Audio Enabled');
+                                        }}
+                                        className="w-7 h-7 rounded-lg text-slate-400 hover:text-white hover:bg-[#1a222d] flex items-center justify-center transition-colors text-xs"
+                                        title={soundEnabled ? 'Mute POS Sounds' : 'Enable POS Sounds'}
+                                    >
+                                        {soundEnabled ? (
+                                            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+                                                <path strokeLinecap="round" strokeLinejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                                            </svg>
+                                        ) : (
+                                            <svg className="w-4 h-4 text-rose-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+                                                <path strokeLinecap="round" strokeLinejoin="round" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15zM17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2" />
+                                            </svg>
+                                        )}
+                                    </button>
+                                    <button
+                                        type="button"
+                                        onClick={toggleFullscreen}
+                                        className="w-7 h-7 rounded-lg text-slate-400 hover:text-white hover:bg-[#1a222d] flex items-center justify-center transition-colors text-xs"
+                                        title={isFullscreen ? 'Exit Fullscreen' : 'Fullscreen'}
+                                    >
+                                        <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                                            <path strokeLinecap="round" strokeLinejoin="round" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4" />
+                                        </svg>
+                                    </button>
+                                    <button
+                                        type="button"
+                                        onClick={() => {
+                                            if (isWaiterUser) {
+                                                setLockPin('');
+                                                setLockError('');
+                                                setLoggedInUserName('');
+                                                setSelectedWaiterName('');
+                                                setSelectedWaiterId(null);
+                                                localStorage.removeItem('alpha_hotel_selected_waiter');
+                                                try {
+                                                    sessionStorage.setItem('pos_is_locked', 'true');
+                                                    sessionStorage.removeItem('pos_is_unlocked');
+                                                } catch (_) {}
+                                                setIsPosLocked(true);
+                                            } else {
+                                                if (!verifyPosAccess('pos_lock_register', 'Lock Register')) return;
+                                                setLockPin('');
+                                                setLockError('');
+                                                try {
+                                                    sessionStorage.setItem('pos_is_locked', 'true');
+                                                    sessionStorage.removeItem('pos_is_unlocked');
+                                                } catch (_) {}
+                                                setIsPosLocked(true);
+                                            }
+                                        }}
+                                        className="w-7 h-7 rounded-lg text-slate-400 hover:text-amber-300 hover:bg-[#1a222d] flex items-center justify-center transition-colors text-xs"
+                                        title={isWaiterUser ? 'Lock & Switch Waiter' : 'Lock Terminal'}
+                                    >
+                                        <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                                            <path strokeLinecap="round" strokeLinejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                                        </svg>
+                                    </button>
                                 </div>
                             </div>
 
-                            {/* Center Information Badges */}
-                            <div className="hidden md:flex items-center gap-3">
-                                <div className="flex items-center gap-2 bg-[#0c161e] border border-[#162a2e] px-2.5 py-1 rounded-xl text-xs">
-                                    <span className="text-base">📠</span>
-                                    <div>
-                                        <p className="text-[9px] text-gray-400 font-bold uppercase leading-none">Till ID</p>
-                                        <p className="text-xs font-bold text-white leading-none mt-0.5 font-mono">TILL-01</p>
+                            {/* Right Status Pills + Primary Emerald Shift Action */}
+                            <div className="flex items-center gap-2 overflow-x-auto scrollbar-none">
+                                {/* Till Box */}
+                                <div className="hidden sm:flex items-center gap-2 bg-[#171e27] border border-[#253040] px-2.5 py-1 rounded-lg">
+                                    {PosSvg.till}
+                                    <div className="leading-tight">
+                                        <p className="text-[9px] text-slate-400 font-semibold uppercase tracking-wide">TILL-</p>
+                                        <p className="text-[11px] font-bold text-white font-mono">01</p>
                                     </div>
                                 </div>
 
-                                <div className="flex items-center gap-2 bg-[#0c161e] border border-[#162a2e] px-2.5 py-1 rounded-xl text-xs">
-                                    <span className="text-base">👤</span>
-                                    <div>
-                                        <p className="text-[9px] text-gray-400 font-bold uppercase leading-none">{isWaiterUser ? 'Waiter' : (userRole || 'Cashier')}</p>
-                                        <p className="text-xs font-bold text-white leading-none mt-0.5 truncate max-w-[100px]">{loggedInUserName || (isWaiterUser ? 'Waiter' : 'Admin')}</p>
-                                    </div>
-                                </div>
-
-                                {/* My Bills Quick Header Access */}
-                                <button
-                                    type="button"
+                                {/* User / Role Box */}
+                                <div
                                     onClick={() => {
-                                        playPOSChime('click');
-                                        if (!verifyPosAccess('pos_view_my_bills', 'My Bills')) return;
-                                        window.location.href = '/dashboard/my-bills';
+                                        if (isWaiterUser) {
+                                            setLockPin('');
+                                            setLockError('');
+                                            setLoggedInUserName('');
+                                            setSelectedWaiterName('');
+                                            setSelectedWaiterId(null);
+                                            localStorage.removeItem('alpha_hotel_selected_waiter');
+                                            try {
+                                                sessionStorage.setItem('pos_is_locked', 'true');
+                                                sessionStorage.removeItem('pos_is_unlocked');
+                                            } catch (_) {}
+                                            setIsPosLocked(true);
+                                        }
                                     }}
-                                    className="flex items-center gap-2 bg-gradient-to-r from-blue-950 via-indigo-950 to-slate-900 border border-blue-500/40 hover:border-blue-400 px-3 py-1 rounded-xl text-xs text-blue-200 hover:text-white transition-all cursor-pointer shadow-sm group"
-                                    title="Open My Bills & Waiter Checks"
+                                    className={`hidden sm:flex items-center gap-2 bg-[#171e27] border border-[#253040] px-2.5 py-1 rounded-lg ${isWaiterUser ? 'cursor-pointer hover:border-amber-500/50' : ''}`}
+                                    title={isWaiterUser ? 'Click to Switch Waiter PIN' : (loggedInUserName || 'Staff')}
                                 >
-                                    <span className="text-base group-hover:scale-110 transition-transform">📋</span>
-                                    <div className="text-left">
-                                        <p className="text-[9px] text-blue-400 font-bold uppercase leading-none">Waiter Checks</p>
-                                        <p className="text-xs font-black text-white leading-none mt-0.5">My Bills</p>
-                                    </div>
-                                    {waiterUnpaidCount > 0 && (
-                                        <span className="ml-1 px-1.5 py-0.2 rounded-full bg-amber-400 text-slate-900 text-[9px] font-black animate-pulse">
-                                            {waiterUnpaidCount}
-                                        </span>
-                                    )}
-                                </button>
-
-                                <div className="flex items-center gap-2 bg-[#0c161e] border border-[#162a2e] px-2.5 py-1 rounded-xl text-xs">
-                                    <span className="text-base">📅</span>
-                                    <div>
-                                        <p className="text-[9px] text-gray-400 font-bold uppercase leading-none">Date & Time</p>
-                                        <p className="text-xs font-bold text-white leading-none mt-0.5 font-mono">{currentTime || '10:24 AM'}</p>
+                                    {PosSvg.user}
+                                    <div className="leading-tight">
+                                        <p className="text-[9px] text-slate-400 font-semibold uppercase tracking-wide truncate max-w-[85px]">
+                                            {isWaiterUser ? 'WAITER' : (userRole || 'SUP ADM')}
+                                        </p>
+                                        <p className="text-[11px] font-bold text-white truncate max-w-[100px] uppercase">
+                                            {loggedInUserName || (isWaiterUser ? 'Waiter' : 'HAWKINS')}
+                                        </p>
                                     </div>
                                 </div>
 
-                                {/* Shift Controls: Start Shift & End Shift (Real vibrant colors, NEVER grayed out) */}
+                                {/* Shift Box */}
+                                <div
+                                    onClick={() => {
+                                        if (!hasActiveShift) {
+                                            if (!verifyPosAccess('pos_start_shift', 'Start Shift & Open Register')) return;
+                                            setShowManualStartShiftModal(true);
+                                        }
+                                    }}
+                                    className="hidden md:flex items-center gap-2 bg-[#171e27] border border-[#253040] px-2.5 py-1 rounded-lg cursor-pointer hover:border-[#374860]"
+                                    title={hasActiveShift ? `Active Shift • Float: Ksh ${(shift?.openingCash || defaultOpeningFloat || 0).toLocaleString()}` : 'Click to Start Shift'}
+                                >
+                                    {(shift?.name || detectCurrentShiftCycle()).toLowerCase().includes('night') ? PosSvg.moon : PosSvg.sun}
+                                    <div className="leading-tight">
+                                        <p className="text-[9px] text-slate-400 font-semibold leading-none">
+                                            {(shift?.name || detectCurrentShiftCycle()).split(' ')[0]}
+                                        </p>
+                                        <p className="text-[11px] font-bold text-white leading-tight">
+                                            Shift
+                                        </p>
+                                    </div>
+                                </div>
+
+                                {/* Date & Time Box */}
+                                <div className="hidden md:flex items-center gap-2 bg-[#171e27] border border-[#253040] px-2.5 py-1 rounded-lg">
+                                    {PosSvg.clock}
+                                    <div className="leading-tight">
+                                        <p className="text-[9px] text-slate-400 font-semibold leading-none">Date &amp; Time</p>
+                                        <p className="text-[11px] font-bold text-white font-mono leading-tight">
+                                            {currentTime || '12:00:00 PM'}
+                                        </p>
+                                    </div>
+                                </div>
+
+                                {/* Vibrant Solid Emerald Action Button: End Shift / Start Shift */}
                                 {hasActiveShift ? (
-                                    <>
-                                        <div 
-                                            className={`flex items-center gap-1.5 px-2.5 py-1 rounded-xl text-xs font-black border shadow-sm ${
-                                                (shift?.name || detectCurrentShiftCycle()).toLowerCase().includes('night')
-                                                    ? 'bg-purple-950/60 border-purple-500/50 text-purple-200 shadow-purple-900/30'
-                                                    : 'bg-amber-950/60 border-amber-500/50 text-amber-200 shadow-amber-900/30'
-                                            }`}
-                                            title={`Shift: ${shift?.name || detectCurrentShiftCycle()} • Float: Ksh ${(shift?.openingCash || defaultOpeningFloat || 0).toLocaleString()}`}
-                                        >
-                                            <span className="text-sm">{(shift?.name || detectCurrentShiftCycle()).toLowerCase().includes('night') ? '🌙' : '☀️'}</span>
-                                            <span>{shift?.name || detectCurrentShiftCycle()}</span>
-                                            <span className="w-1.5 h-1.5 rounded-full bg-[#00e676] animate-pulse"></span>
-                                        </div>
-                                        <button
-                                            type="button"
-                                            onClick={() => {
-                                                playPOSChime('click');
-                                                if (!verifyPosAccess('pos_close_register', 'End Shift & Close Register')) return;
-                                                handleCloseRegister();
-                                            }}
-                                            className="flex items-center gap-1.5 px-3 py-1 bg-gradient-to-r from-rose-600 to-red-600 hover:from-rose-500 hover:to-red-500 text-white font-black text-xs rounded-xl shadow-md shadow-rose-950/50 border border-rose-400/50 transition-all cursor-pointer"
-                                            title="End Active Shift & Close Register (Z-Report)"
-                                        >
-                                            <span>⏹️</span>
-                                            <span>End Shift</span>
-                                        </button>
-                                    </>
+                                    <button
+                                        type="button"
+                                        onClick={() => {
+                                            playPOSChime('click');
+                                            if (!verifyPosAccess('pos_close_register', 'End Shift & Close Register')) return;
+                                            handleCloseRegister();
+                                        }}
+                                        className="px-4 py-1.5 bg-[#10b981] hover:bg-[#059669] active:scale-95 text-white font-bold text-xs rounded-lg shadow-sm transition-all cursor-pointer whitespace-nowrap"
+                                        title="End Active Shift & Close Register (Z-Report)"
+                                    >
+                                        End Shift
+                                    </button>
                                 ) : (
                                     <button
                                         type="button"
@@ -6562,121 +6767,41 @@ export default function POSPage() {
                                             if (!verifyPosAccess('pos_start_shift', 'Start Shift & Open Register')) return;
                                             setShowManualStartShiftModal(true);
                                         }}
-                                        className="flex items-center gap-1.5 px-3 py-1 bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white font-black text-xs rounded-xl shadow-md shadow-emerald-950/50 border border-emerald-400/50 transition-all cursor-pointer"
-                                        title="Open Register & Start Cashier Shift Float"
+                                        className="px-4 py-1.5 bg-[#10b981] hover:bg-[#059669] active:scale-95 text-white font-bold text-xs rounded-lg shadow-sm transition-all cursor-pointer whitespace-nowrap"
+                                        title="Open Register & Start Shift"
                                     >
-                                        <span>▶️</span>
-                                        <span>Start Shift</span>
+                                        Start Shift
                                     </button>
                                 )}
 
-                                <div className="flex items-center gap-1.5 bg-emerald-950/60 border border-[#00e676]/40 px-3 py-1 rounded-full text-xs text-[#00e676] font-bold shadow-[0_0_10px_rgba(0,230,118,0.15)]">
-                                    <span className="w-2 h-2 rounded-full bg-[#00e676] animate-pulse" />
-                                    <span>Online</span>
-                                </div>
-                            </div>
-
-                            {/* Right Utility Buttons & Theme Switcher */}
-                            <div className="flex items-center gap-2">
-                                {/* THEME SWITCHER PILL */}
-                                <div className="flex items-center bg-[#0d161e] p-0.5 rounded-xl border border-[#00e676]/40 shadow-sm">
-                                    <button
-                                        type="button"
-                                        onClick={() => toggleTheme('classic')}
-                                        className={`px-2.5 py-1 rounded-lg text-xs font-bold transition-all ${
-                                            (posTheme as string) === 'classic'
-                                                ? 'bg-white text-gray-900 shadow-md font-black'
-                                                : 'text-gray-400 hover:text-white'
-                                        }`}
-                                        title="Switch to Classic Theme"
-                                    >
-                                        ☀️ Classic
-                                    </button>
-                                    <button
-                                        type="button"
-                                        onClick={() => toggleTheme('cyber')}
-                                        className={`px-2.5 py-1 rounded-lg text-xs font-bold transition-all ${
-                                            (posTheme as string) === 'cyber'
-                                                ? 'bg-[#00e676] text-black shadow-md shadow-[#00e676]/30 font-black'
-                                                : 'text-gray-400 hover:text-white'
-                                        }`}
-                                        title="Active: Cyber Emerald Theme"
-                                    >
-                                        🟢 Cyber Emerald
-                                    </button>
-                                </div>
-
-                                <button
-                                    type="button"
-                                    onClick={() => {
-                                        if (!verifyPosAccess('pos_home_dashboard', 'Home Dashboard')) return;
-                                        window.location.href = '/dashboard';
-                                    }}
-                                    className="w-8 h-8 rounded-xl bg-[#0d161e] border border-[#162a2e] hover:border-[#00e676]/50 flex items-center justify-center text-xs text-gray-300 hover:text-white transition-all cursor-pointer"
-                                    title="Home Dashboard"
-                                >
-                                    🏠
-                                </button>
-                                <button
-                                    type="button"
-                                    onClick={() => {
-                                        if (!verifyPosAccess('pos_shortcuts_view', 'Keyboard Shortcuts')) return;
-                                        setShowShortcutsModal(true);
-                                    }}
-                                    className="w-8 h-8 rounded-xl bg-[#0d161e] border border-[#162a2e] hover:border-[#00e676]/50 flex items-center justify-center text-xs text-gray-300 hover:text-white transition-all cursor-pointer"
-                                    title="Keyboard Shortcuts [F1]"
-                                >
-                                    ⌨️
-                                </button>
-                                <button
-                                    type="button"
-                                    onClick={() => {
-                                        if (!verifyPosAccess('pos_reports_view', 'Sales Reports')) return;
-                                        window.location.href = '/dashboard/reports';
-                                    }}
-                                    className="w-8 h-8 rounded-xl bg-[#0d161e] border border-[#162a2e] hover:border-[#00e676]/50 flex items-center justify-center text-xs text-gray-300 hover:text-white transition-all cursor-pointer"
-                                    title="Reports"
-                                >
-                                    📊
-                                </button>
-                                <button
-                                    type="button"
-                                    onClick={() => {
-                                        if (!verifyPosAccess('pos_lock_register', 'Lock Register')) return;
-                                        requireSupervisorAuth('Lock Register', 'Lock POS screen', () => {
-                                            toast.success('Register Lock Active');
-                                        });
-                                    }}
-                                    className="w-8 h-8 rounded-xl bg-[#0d161e] border border-[#162a2e] hover:border-[#00e676]/50 flex items-center justify-center text-xs text-gray-300 hover:text-white transition-all cursor-pointer"
-                                    title="Lock Register"
-                                >
-                                    🔒
-                                </button>
+                                {/* Subtle Logout */}
                                 <button
                                     type="button"
                                     onClick={() => {
                                         localStorage.removeItem('user');
                                         window.location.href = '/';
                                     }}
-                                    className="w-8 h-8 rounded-xl bg-red-950/40 border border-red-500/30 hover:bg-red-600 flex items-center justify-center text-xs text-red-400 hover:text-white transition-all"
+                                    className="w-8 h-8 rounded-lg bg-[#171e27] border border-[#253040] hover:border-rose-500/50 hover:bg-rose-950/50 flex items-center justify-center text-slate-400 hover:text-rose-300 transition-all shrink-0"
                                     title="Logout"
                                 >
-                                    🚪
+                                    <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+                                        <path strokeLinecap="round" strokeLinejoin="round" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" />
+                                    </svg>
                                 </button>
                             </div>
                         </header>
 
-                        {/* 2. BODY FLEX ROW: LEFT NAV + MAIN CONTENT + RIGHT CART */}
+                        {/* 2. BODY FLEX ROW: LEFT RAIL + CENTER MENU + RIGHT ORDER PANEL */}
                         <div className="flex-1 flex overflow-hidden">
-                            {/* A. SLIM LEFT SIDEBAR */}
-                            <aside className="w-[74px] shrink-0 bg-[#060b0f] border-r border-[#142226] flex flex-col items-center py-3 gap-2 overflow-y-auto">
+                            {/* A. SLEEK VERTICAL LEFT ICON RAIL */}
+                            <aside className="w-[68px] shrink-0 bg-[#0d1218] border-r border-[#1f2937] flex flex-col items-center py-2.5 px-1.5 gap-1.5 overflow-y-auto pos-dark-scroll">
                                 <button
                                     type="button"
-                                    className="w-14 py-2 rounded-xl bg-[#00e676]/15 border border-[#00e676] text-[#00e676] flex flex-col items-center gap-1 shadow-[0_0_12px_rgba(0,230,118,0.25)]"
+                                    className="w-full py-2 rounded-xl bg-[#102921] border border-[#10b981]/50 text-[#22c55e] flex flex-col items-center gap-1 transition-all"
                                     title="POS Screen"
                                 >
-                                    <span className="text-xl">🛒</span>
-                                    <span className="text-[10px] font-black uppercase tracking-wider">POS</span>
+                                    {PosSvg.posRail}
+                                    <span className="text-[10px] font-bold tracking-wide">POS</span>
                                 </button>
 
                                 <button
@@ -6685,14 +6810,14 @@ export default function POSPage() {
                                         if (!verifyPosAccess('pos_select_tables', 'Dining Floor & Tables')) return;
                                         setShowMoveTableModal(true);
                                     }}
-                                    className="w-14 py-2 rounded-xl bg-[#0a1219] hover:bg-[#101c27] text-gray-400 hover:text-white flex flex-col items-center gap-1 border border-transparent hover:border-[#162a2e] transition-all cursor-pointer"
+                                    className="w-full py-2 rounded-xl text-slate-400 hover:text-white hover:bg-[#161e29] flex flex-col items-center gap-1 border border-transparent hover:border-[#242f3d] transition-all cursor-pointer"
                                     title="Tables Selection / Transfer"
                                 >
-                                    <span className="text-xl">🪑</span>
-                                    <span className="text-[10px] font-bold">Tables</span>
+                                    {PosSvg.tableRail}
+                                    <span className="text-[10px] font-medium">Tables</span>
                                 </button>
 
-                                {/* My Bills Sidebar Button */}
+                                {/* My Bills Highlight Tile */}
                                 <button
                                     type="button"
                                     onClick={() => {
@@ -6700,13 +6825,13 @@ export default function POSPage() {
                                         if (!verifyPosAccess('pos_view_my_bills', 'My Bills')) return;
                                         window.location.href = '/dashboard/my-bills';
                                     }}
-                                    className="w-14 py-2 rounded-xl bg-gradient-to-b from-blue-900/40 via-indigo-900/40 to-slate-900 hover:from-blue-800/60 hover:to-indigo-800/60 text-blue-300 hover:text-white flex flex-col items-center gap-1 border border-blue-500/40 hover:border-blue-400 transition-all cursor-pointer relative shadow-md shadow-blue-950/50"
+                                    className="w-full py-2 rounded-xl bg-[#152236] hover:bg-[#1a2c47] text-blue-300 hover:text-white flex flex-col items-center gap-1 border border-blue-500/45 hover:border-blue-400 transition-all cursor-pointer relative shadow-sm"
                                     title="My Bills & Waiter Checks"
                                 >
-                                    <span className="text-xl">📋</span>
-                                    <span className="text-[9px] font-black uppercase text-center leading-tight">My Bills</span>
+                                    {PosSvg.billsRail}
+                                    <span className="text-[9px] font-bold uppercase text-center leading-tight">MY BILLS</span>
                                     {waiterUnpaidCount > 0 && (
-                                        <span className="absolute top-1 right-1 w-4 h-4 rounded-full bg-amber-400 text-slate-900 text-[9px] font-black flex items-center justify-center animate-bounce">
+                                        <span className="absolute top-1 right-1 w-4 h-4 rounded-full bg-amber-400 text-slate-900 text-[9px] font-bold flex items-center justify-center">
                                             {waiterUnpaidCount}
                                         </span>
                                     )}
@@ -6718,14 +6843,11 @@ export default function POSPage() {
                                         if (!verifyPosAccess('pos_send_kot', 'Kitchen KOT Orders')) return;
                                         sendToKitchen();
                                     }}
-                                    className="w-14 py-2 rounded-xl bg-[#0a1219] hover:bg-[#101c27] text-gray-400 hover:text-white flex flex-col items-center gap-1 relative border border-transparent hover:border-[#162a2e] transition-all cursor-pointer"
+                                    className="w-full py-2 rounded-xl text-slate-400 hover:text-white hover:bg-[#161e29] flex flex-col items-center gap-1 relative border border-transparent hover:border-[#242f3d] transition-all cursor-pointer"
                                     title="Kitchen Orders / KOT [F9]"
                                 >
-                                    <span className="text-xl">👨‍🍳</span>
-                                    <span className="text-[10px] font-bold">Kitchen</span>
-                                    <span className="absolute top-1 right-1 w-4 h-4 rounded-full bg-red-600 text-white text-[9px] font-black flex items-center justify-center shadow-md">
-                                        3
-                                    </span>
+                                    {PosSvg.kitchenRail}
+                                    <span className="text-[10px] font-medium">Kitchen</span>
                                 </button>
 
                                 <button
@@ -6734,15 +6856,13 @@ export default function POSPage() {
                                         if (!verifyPosAccess('pos_pending_bills', 'Pending Bills & Held Orders')) return;
                                         setShowHeldSalesModal(true);
                                     }}
-                                    className="w-14 py-2 rounded-xl bg-[#0a1219] hover:bg-[#101c27] text-gray-400 hover:text-white flex flex-col items-center gap-1 relative border border-transparent hover:border-[#162a2e] transition-all cursor-pointer"
+                                    className="w-full py-2 rounded-xl text-slate-400 hover:text-white hover:bg-[#161e29] flex flex-col items-center gap-1 relative border border-transparent hover:border-[#242f3d] transition-all cursor-pointer"
                                     title="Pending Bills / Held Sales"
                                 >
-                                    <span className="text-xl">⏱️</span>
-                                    <span className="text-[9px] font-bold text-center leading-tight">Pending Bills</span>
+                                    {PosSvg.pendingRail}
+                                    <span className="text-[9px] font-medium text-center leading-tight">Pending Bills</span>
                                     {heldSales.length > 0 && (
-                                        <span className="absolute top-1 right-1 w-4 h-4 rounded-full bg-red-600 text-white text-[9px] font-black flex items-center justify-center shadow-md">
-                                            {heldSales.length}
-                                        </span>
+                                        <span className="absolute top-1.5 right-2 w-2 h-2 rounded-full bg-rose-500 animate-pulse" />
                                     )}
                                 </button>
 
@@ -6753,37 +6873,41 @@ export default function POSPage() {
                                         loadUnpaidOrders();
                                         setShowMergeModal(true);
                                     }}
-                                    className="w-14 py-2 rounded-xl bg-[#0a1219] hover:bg-[#101c27] text-gray-400 hover:text-white flex flex-col items-center gap-1 border border-transparent hover:border-[#162a2e] transition-all cursor-pointer"
+                                    className="w-full py-2 rounded-xl text-slate-400 hover:text-white hover:bg-[#161e29] flex flex-col items-center gap-1 border border-transparent hover:border-[#242f3d] transition-all cursor-pointer"
                                     title="Bill Merge / Combine Tables"
                                 >
-                                    <span className="text-xl">🔀</span>
-                                    <span className="text-[9px] font-bold text-center leading-tight">Bill Merge</span>
+                                    {PosSvg.mergeRail}
+                                    <span className="text-[9px] font-medium text-center leading-tight">Bill Merge</span>
                                 </button>
 
                                 <button
                                     type="button"
                                     onClick={() => {
                                         if (!verifyPosAccess('pos_view_terminal', 'Customers & Guest Folios')) return;
-                                        toast.success('Guest / Room Folio selector available in Payment Modal');
+                                        toast.success('Guest / Room Folio selector available inside Payment Terminal');
                                     }}
-                                    className="w-14 py-2 rounded-xl bg-[#0a1219] hover:bg-[#101c27] text-gray-400 hover:text-white flex flex-col items-center gap-1 border border-transparent hover:border-[#162a2e] transition-all cursor-pointer"
+                                    className="w-full py-2 rounded-xl text-slate-400 hover:text-white hover:bg-[#161e29] flex flex-col items-center gap-1 border border-transparent hover:border-[#242f3d] transition-all cursor-pointer"
                                     title="Customers & Room Residents"
                                 >
-                                    <span className="text-xl">👥</span>
-                                    <span className="text-[9px] font-bold">Customers</span>
+                                    {PosSvg.customersRail}
+                                    <span className="text-[9px] font-medium">Customers</span>
                                 </button>
 
                                 <button
                                     type="button"
                                     onClick={() => {
                                         if (!verifyPosAccess('pos_shift_reconciliation', 'Stock Inventory Audit')) return;
-                                        toast.success('Stock inventory: live batch tracking enabled');
+                                        setShowLowStockDropdown(prev => !prev);
+                                        toast.success(`${lowStockProducts.length} items below threshold • Live FIFO batches active`);
                                     }}
-                                    className="w-14 py-2 rounded-xl bg-[#0a1219] hover:bg-[#101c27] text-gray-400 hover:text-white flex flex-col items-center gap-1 border border-transparent hover:border-[#162a2e] transition-all cursor-pointer"
+                                    className="w-full py-2 rounded-xl text-slate-400 hover:text-white hover:bg-[#161e29] flex flex-col items-center gap-1 border border-transparent hover:border-[#242f3d] transition-all cursor-pointer relative"
                                     title="Stock Inventory"
                                 >
-                                    <span className="text-xl">📦</span>
-                                    <span className="text-[10px] font-bold">Stock</span>
+                                    {PosSvg.stockRail}
+                                    <span className="text-[10px] font-medium">Stock</span>
+                                    {lowStockProducts.length > 0 && (
+                                        <span className="w-1.5 h-1.5 rounded-full bg-amber-400 absolute top-1.5 right-2" />
+                                    )}
                                 </button>
 
                                 <button
@@ -6792,73 +6916,122 @@ export default function POSPage() {
                                         if (!verifyPosAccess('pos_reports_view', 'Sales Reports')) return;
                                         window.location.href = '/dashboard/reports';
                                     }}
-                                    className="w-14 py-2 rounded-xl bg-[#0a1219] hover:bg-[#101c27] text-gray-400 hover:text-white flex flex-col items-center gap-1 border border-transparent hover:border-[#162a2e] transition-all mt-auto cursor-pointer"
+                                    className="w-full py-2 rounded-xl text-slate-400 hover:text-white hover:bg-[#161e29] flex flex-col items-center gap-1 border border-transparent hover:border-[#242f3d] transition-all mt-auto cursor-pointer"
                                     title="Sales Reports"
                                 >
-                                    <span className="text-xl">📈</span>
-                                    <span className="text-[10px] font-bold">Reports</span>
+                                    {PosSvg.reportsRail}
+                                    <span className="text-[10px] font-medium">Reports</span>
                                 </button>
+                                {(posTheme as string) === 'cyber' && showLowStockDropdown && (
+                                    <div className="fixed left-[76px] bottom-14 w-72 bg-[#161d26] border border-[#2a3647] rounded-xl shadow-2xl z-50 overflow-hidden text-xs">
+                                        <div className="px-3 py-2.5 bg-[#11161d] border-b border-[#242e3d] flex items-center justify-between">
+                                            <div>
+                                                <h4 className="font-bold text-white">Low Stock Monitor</h4>
+                                                <p className="text-[10px] text-slate-400">{lowStockProducts.length} items below 10 portions</p>
+                                            </div>
+                                            <button
+                                                type="button"
+                                                onClick={() => setShowLowStockDropdown(false)}
+                                                className="text-slate-400 hover:text-white px-1"
+                                            >
+                                                ✕
+                                            </button>
+                                        </div>
+                                        <div className="max-h-60 overflow-y-auto pos-dark-scroll divide-y divide-[#202937]">
+                                            {lowStockProducts.length === 0 ? (
+                                                <div className="p-4 text-center text-slate-400">All dishes well stocked!</div>
+                                            ) : (
+                                                lowStockProducts.map(p => (
+                                                    <div key={p.id} className="flex items-center justify-between px-3 py-2 hover:bg-[#1c2430]">
+                                                        <span className="text-slate-200 font-medium truncate pr-2">{p.name}</span>
+                                                        <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold shrink-0 ${p.stock === 0 ? 'bg-rose-950 text-rose-300' : 'bg-amber-950 text-amber-300'}`}>
+                                                            {p.stock === 0 ? 'OUT' : `${p.stock} left`}
+                                                        </span>
+                                                    </div>
+                                                ))
+                                            )}
+                                        </div>
+                                        <div className="p-2 border-t border-[#242e3d] bg-[#11161d]">
+                                            <a
+                                                href="/dashboard/dish-stock"
+                                                className="block w-full py-1.5 text-center font-semibold text-[#22c55e] hover:bg-[#102921] rounded-lg transition-colors"
+                                            >
+                                                Open Dish Stock Ledger →
+                                            </a>
+                                        </div>
+                                    </div>
+                                )}
                             </aside>
 
-                            {/* B. CENTER PRODUCT AREA */}
-                            <main className="flex-1 flex flex-col overflow-hidden bg-[#070d12]">
-                                {/* Search & Categories Bar */}
-                                <div className="p-3 bg-[#080f15] border-b border-[#142226] flex flex-col gap-2.5">
-                                    <div className="flex items-center gap-2.5 flex-wrap">
+                            {/* B. CENTER PRODUCT WORKSPACE */}
+                            <main className="flex-1 min-w-0 flex flex-col overflow-hidden bg-[#10151c]">
+                                {/* Search, Order Types & Category Filter Strip */}
+                                <div className="px-3 pt-2.5 pb-1.5 bg-[#11171f] border-b border-[#1f2937] flex flex-col gap-2">
+                                    {/* Row 1: Search + Order Modes + Select Table */}
+                                    <div className="flex items-center gap-2 flex-wrap">
                                         {/* Search Input */}
-                                        <div className="flex-1 min-w-[240px] bg-[#0b141c] border border-[#1a2f35] focus-within:border-[#00e676] rounded-xl flex items-center px-3 py-2 gap-2 transition-all">
-                                            <span className="text-gray-400 text-sm">🔍</span>
+                                        <div className="flex-1 min-w-[220px] bg-[#161d26] border border-[#253040] focus-within:border-[#10b981] rounded-lg flex items-center px-3 py-1.5 gap-2 transition-colors">
+                                            {PosSvg.search}
                                             <input
                                                 ref={searchInputRef}
                                                 type="text"
                                                 value={searchQuery}
                                                 onChange={(e) => setSearchQuery(e.target.value)}
                                                 placeholder="Search product by name or scan barcode..."
-                                                className="bg-transparent text-white text-xs sm:text-sm font-medium w-full focus:outline-none placeholder-gray-500"
+                                                className="bg-transparent text-slate-100 text-xs sm:text-[13px] w-full focus:outline-none placeholder-slate-500"
                                             />
-                                            <span className="text-xs font-mono font-bold text-gray-400 bg-[#132029] px-2 py-0.5 rounded-md border border-white/5 shrink-0">
+                                            {searchQuery && (
+                                                <button
+                                                    type="button"
+                                                    onClick={() => setSearchQuery('')}
+                                                    className="text-slate-400 hover:text-white text-xs px-1"
+                                                >
+                                                    ✕
+                                                </button>
+                                            )}
+                                            <span className="text-[11px] font-mono font-semibold text-slate-400 bg-[#1e2733] px-2 py-0.5 rounded border border-[#2d3a4b] shrink-0">
                                                 ||||| F2
                                             </span>
                                         </div>
 
-                                        {/* Dining Mode Pills */}
-                                        <div className="flex items-center gap-1 bg-[#0b141c] p-1 rounded-xl border border-[#1a2f35]">
+                                        {/* Order Mode Pills */}
+                                        <div className="flex items-center gap-1 bg-[#161d26] p-1 rounded-lg border border-[#253040]">
                                             {[
-                                                { id: 'dine_in', label: '🍽️ Dine-In' },
-                                                { id: 'takeaway', label: '📦 Takeout' },
-                                                { id: 'room_service', label: '🏨 Room' },
-                                                { id: 'delivery', label: '🛵 Delivery' }
+                                                { id: 'dine_in', label: 'Dine-in', icon: '🍽️' },
+                                                { id: 'takeaway', label: 'Takeout', icon: '📦' },
+                                                { id: 'room_service', label: 'Room', icon: '🏨' },
+                                                { id: 'delivery', label: 'Delivery', icon: '🛵' }
                                             ].map(t => (
                                                 <button
                                                     key={t.id}
                                                     type="button"
                                                     onClick={() => setOrderType(t.id as any)}
-                                                    className={`px-2.5 py-1 rounded-lg text-xs font-bold transition-all ${
+                                                    className={`px-2.5 py-1 rounded-md text-xs font-semibold transition-all flex items-center gap-1.5 ${
                                                         orderType === t.id
-                                                            ? 'bg-[#00e676]/20 text-[#00e676] border border-[#00e676]/50 shadow-sm'
-                                                            : 'text-gray-400 hover:text-white'
+                                                            ? 'bg-[#103c2e] text-[#34d399] border border-[#10b981]/50 shadow-sm'
+                                                            : 'text-slate-400 hover:text-slate-200 border border-transparent'
                                                     }`}
                                                 >
-                                                    {t.label}
+                                                    <span className="text-[11px]">{t.icon}</span>
+                                                    <span>{t.label}</span>
                                                 </button>
                                             ))}
                                         </div>
 
-                                        {/* Table Selector */}
+                                        {/* Select Table Button */}
                                         <button
                                             type="button"
                                             onClick={() => setShowMoveTableModal(true)}
-                                            className="px-3 py-1.5 rounded-xl bg-[#0b141c] border border-[#1a2f35] hover:border-[#00e676]/50 text-xs font-bold text-[#00e676] flex items-center gap-1.5 transition-all"
+                                            className="px-3 py-1.5 rounded-lg bg-[#161d26] border border-[#253040] hover:border-[#10b981]/60 text-xs font-semibold text-slate-200 flex items-center gap-1.5 transition-all cursor-pointer shrink-0"
                                         >
-                                            <span>🪑</span>
+                                            <span className="text-rose-400 text-xs">🪑</span>
                                             <span>{tableNo ? `Table ${tableNo}` : 'Select Table'}</span>
                                         </button>
                                     </div>
 
-                                    {/* Sub-row: Waiter Selector & SUPER PREMIUM DISH MENU SCROLL BUTTONS (Yellow Line 1) */}
-                                    <div className="flex items-center justify-between gap-3 pt-0.5">
-                                        {/* Waiter Selector */}
-                                        <div className="flex items-center gap-2">
+                                    {/* Row 2: Compact Staff Waiter + Invoice/Covers + Slim Scroll Controls */}
+                                    <div className="flex items-center justify-between gap-2">
+                                        <div className="flex items-center gap-2 flex-wrap">
                                             <select
                                                 value={selectedWaiterId || ''}
                                                 onChange={(e) => {
@@ -6867,25 +7040,42 @@ export default function POSPage() {
                                                     const w = waiters.find(item => item.user_id === id);
                                                     setSelectedWaiterName(w ? w.full_name : '');
                                                 }}
-                                                className="px-3 py-2 bg-gradient-to-r from-[#0b141c] to-[#0e1a24] border border-[#1a2f35] hover:border-emerald-500/50 rounded-xl text-xs font-bold text-gray-200 focus:outline-none focus:border-[#00e676] shadow-inner cursor-pointer"
+                                                className="px-2.5 py-1 bg-[#161d26] border border-[#253040] hover:border-[#374860] rounded-lg text-xs font-medium text-slate-200 focus:outline-none focus:border-[#10b981] cursor-pointer"
                                             >
-                                                <option value="">👤 Select Waiter</option>
+                                                <option value="">Waiter / Server</option>
                                                 {waiters.map(w => (
-                                                    <option key={w.user_id} value={w.user_id} className="bg-[#0b141c] text-white">
+                                                    <option key={w.user_id} value={w.user_id} className="bg-[#161d26] text-white">
                                                         {w.full_name}
                                                     </option>
                                                 ))}
                                             </select>
-                                        </div>
 
-                                        {/* SUPER PREMIUM DISH MENU SCROLL CONTROLS */}
-                                        <div className="flex items-center gap-2 bg-[#091219]/90 p-1 rounded-2xl border border-emerald-500/40 shadow-lg shadow-black/60">
-                                            <div className="hidden md:flex items-center gap-1.5 px-2 text-[11px] font-black uppercase tracking-wider text-emerald-400">
-                                                <span className="w-2 h-2 rounded-full bg-[#00e676] animate-pulse"></span>
-                                                <span>Menu Scroll</span>
+                                            <div className="hidden sm:flex items-center gap-1 bg-[#161d26] border border-[#253040] rounded-lg px-2 py-0.5 text-[11px] text-slate-300">
+                                                <span className="text-slate-400">Guests:</span>
+                                                <button
+                                                    type="button"
+                                                    onClick={() => setGuestCovers(Math.max(1, guestCovers - 1))}
+                                                    className="w-5 h-5 rounded hover:bg-[#222c3a] text-slate-300 font-bold"
+                                                >
+                                                    −
+                                                </button>
+                                                <span className="font-mono font-bold text-white min-w-[14px] text-center">{guestCovers}</span>
+                                                <button
+                                                    type="button"
+                                                    onClick={() => setGuestCovers(guestCovers + 1)}
+                                                    className="w-5 h-5 rounded hover:bg-[#222c3a] text-slate-300 font-bold"
+                                                >
+                                                    +
+                                                </button>
                                             </div>
 
-                                            {/* Scroll Up Button */}
+                                            <span className="hidden md:inline-block px-2 py-0.5 rounded-lg bg-[#161d26] border border-[#253040] text-[10px] font-mono text-slate-400">
+                                                {invoiceNo}
+                                            </span>
+                                        </div>
+
+                                        {/* Compact Touch Menu Scroll Controls */}
+                                        <div className="flex items-center gap-1">
                                             <button
                                                 type="button"
                                                 onMouseDown={() => handleScrollPressStart('cyber_dishes', 'up')}
@@ -6893,25 +7083,12 @@ export default function POSPage() {
                                                 onMouseLeave={stopContinuousScroll}
                                                 onTouchStart={() => handleScrollPressStart('cyber_dishes', 'up')}
                                                 onTouchEnd={stopContinuousScroll}
-                                                className="group relative px-4 py-2 rounded-xl bg-gradient-to-b from-[#183240] via-[#11242e] to-[#0a161d] hover:from-[#1f4255] hover:via-[#152e3b] hover:to-[#0d1d26] text-white border border-emerald-500/50 hover:border-emerald-400 active:scale-95 transition-all duration-150 flex items-center gap-2 shadow-[0_2px_12px_rgba(0,0,0,0.5)] hover:shadow-[0_0_16px_rgba(0,230,118,0.35)] cursor-pointer select-none"
+                                                className="px-2.5 py-1 rounded-lg bg-[#161d26] hover:bg-[#1e2835] border border-[#253040] hover:border-[#10b981]/50 text-[11px] font-semibold text-slate-300 hover:text-white flex items-center gap-1 transition-all cursor-pointer select-none"
                                                 title="Scroll dishes up (Tap or Hold)"
                                             >
-                                                <div className="w-6 h-6 rounded-lg bg-emerald-500/20 border border-emerald-400/50 flex items-center justify-center text-emerald-400 group-hover:bg-emerald-400 group-hover:text-black transition-colors shadow-sm">
-                                                    <svg className="w-4 h-4 fill-current transition-transform group-hover:-translate-y-0.5" viewBox="0 0 20 20">
-                                                        <path d="M10 4l6 8H4z" />
-                                                    </svg>
-                                                </div>
-                                                <div className="text-left">
-                                                    <span className="block text-xs font-black uppercase tracking-wider text-gray-100 group-hover:text-emerald-300 transition-colors leading-none">
-                                                        Scroll Up
-                                                    </span>
-                                                    <span className="block text-[9px] font-bold text-gray-400 group-hover:text-gray-300 leading-none mt-0.5">
-                                                        Tap / Hold
-                                                    </span>
-                                                </div>
+                                                <span className="text-[#22c55e] text-[9px]">▲</span>
+                                                <span>Up</span>
                                             </button>
-
-                                            {/* Scroll Down Button */}
                                             <button
                                                 type="button"
                                                 onMouseDown={() => handleScrollPressStart('cyber_dishes', 'down')}
@@ -6919,28 +7096,17 @@ export default function POSPage() {
                                                 onMouseLeave={stopContinuousScroll}
                                                 onTouchStart={() => handleScrollPressStart('cyber_dishes', 'down')}
                                                 onTouchEnd={stopContinuousScroll}
-                                                className="group relative px-4 py-2 rounded-xl bg-gradient-to-b from-[#183240] via-[#11242e] to-[#0a161d] hover:from-[#1f4255] hover:via-[#152e3b] hover:to-[#0d1d26] text-white border border-emerald-500/50 hover:border-emerald-400 active:scale-95 transition-all duration-150 flex items-center gap-2 shadow-[0_2px_12px_rgba(0,0,0,0.5)] hover:shadow-[0_0_16px_rgba(0,230,118,0.35)] cursor-pointer select-none"
+                                                className="px-2.5 py-1 rounded-lg bg-[#161d26] hover:bg-[#1e2835] border border-[#253040] hover:border-[#10b981]/50 text-[11px] font-semibold text-slate-300 hover:text-white flex items-center gap-1 transition-all cursor-pointer select-none"
                                                 title="Scroll dishes down (Tap or Hold)"
                                             >
-                                                <div className="w-6 h-6 rounded-lg bg-emerald-500/20 border border-emerald-400/50 flex items-center justify-center text-emerald-400 group-hover:bg-emerald-400 group-hover:text-black transition-colors shadow-sm">
-                                                    <svg className="w-4 h-4 fill-current transition-transform group-hover:translate-y-0.5" viewBox="0 0 20 20">
-                                                        <path d="M10 16l6-8H4z" />
-                                                    </svg>
-                                                </div>
-                                                <div className="text-left">
-                                                    <span className="block text-xs font-black uppercase tracking-wider text-gray-100 group-hover:text-emerald-300 transition-colors leading-none">
-                                                        Scroll Down
-                                                    </span>
-                                                    <span className="block text-[9px] font-bold text-gray-400 group-hover:text-gray-300 leading-none mt-0.5">
-                                                        Tap / Hold
-                                                    </span>
-                                                </div>
+                                                <span className="text-[#22c55e] text-[9px]">▼</span>
+                                                <span>Down</span>
                                             </button>
                                         </div>
                                     </div>
 
-                                    {/* Category Pills Carousel */}
-                                    <div className="flex items-center gap-2 overflow-x-auto pb-0.5 scrollbar-none">
+                                    {/* Row 3: Horizontal Category Pills with Custom Sleek Track */}
+                                    <div className="flex items-center gap-2 overflow-x-auto pb-2 pos-dark-scroll">
                                         {categories.map(cat => {
                                             const isSelected = selectedCategory === cat;
                                             return (
@@ -6948,13 +7114,13 @@ export default function POSPage() {
                                                     key={cat}
                                                     type="button"
                                                     onClick={() => setSelectedCategory(cat)}
-                                                    className={`px-3.5 py-1.5 rounded-xl font-bold text-xs whitespace-nowrap transition-all flex items-center gap-1.5 shrink-0 ${
+                                                    className={`px-3.5 py-1.5 rounded-lg text-xs whitespace-nowrap transition-all flex items-center gap-1.5 shrink-0 ${
                                                         isSelected
-                                                            ? 'bg-[#00e676] text-black shadow-lg shadow-[#00e676]/30 font-black'
-                                                            : 'bg-[#0b141c] text-gray-400 hover:text-white border border-[#1a2f35] hover:border-gray-600'
+                                                            ? 'bg-gradient-to-r from-[#10b981] to-[#22c55e] text-white font-bold shadow-sm'
+                                                            : 'bg-[#161e29] text-slate-300 hover:text-white border border-[#253040] hover:border-[#374860] font-medium'
                                                     }`}
                                                 >
-                                                    <span>{getCategoryIcon(cat)}</span>
+                                                    <span className="text-xs">{getCategoryIcon(cat)}</span>
                                                     <span>{cat}</span>
                                                 </button>
                                             );
@@ -6962,21 +7128,21 @@ export default function POSPage() {
                                     </div>
                                 </div>
 
-                                {/* Product Cards Grid (5-column layout with real food photos!) */}
-                                <div ref={cyberProductGridRef} className="flex-1 overflow-y-auto p-3.5 scroll-smooth">
+                                {/* Product Cards Grid (5-column layout keeping user's exact dishes & images) */}
+                                <div ref={cyberProductGridRef} className="flex-1 overflow-y-auto p-3 pos-dark-scroll scroll-smooth">
                                     {isLoadingProducts ? (
-                                        <div className="flex flex-col items-center justify-center h-64 gap-3 text-gray-400">
-                                            <div className="w-10 h-10 border-4 border-[#00e676]/20 border-t-[#00e676] rounded-full animate-spin" />
-                                            <p className="text-sm font-bold">Loading live restaurant menu...</p>
+                                        <div className="flex flex-col items-center justify-center h-64 gap-3 text-slate-400">
+                                            <div className="w-9 h-9 border-4 border-[#10b981]/20 border-t-[#10b981] rounded-full animate-spin" />
+                                            <p className="text-xs font-semibold">Loading restaurant menu...</p>
                                         </div>
                                     ) : filteredProducts.length === 0 ? (
-                                        <div className="flex flex-col items-center justify-center h-64 text-gray-400 gap-2">
-                                            <span className="text-4xl">🍽️</span>
-                                            <p className="font-bold text-base text-white">No dishes found</p>
-                                            <p className="text-xs text-gray-500">Try searching for another dish or choose 'All'</p>
+                                        <div className="flex flex-col items-center justify-center h-64 text-slate-400 gap-2">
+                                            <span className="text-3xl">🍽️</span>
+                                            <p className="font-semibold text-sm text-white">No dishes found</p>
+                                            <p className="text-xs text-slate-500">Try searching another dish or select All</p>
                                         </div>
                                     ) : (
-                                        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-5 gap-3">
+                                        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3">
                                             {filteredProducts.map(product => {
                                                 const inCartItem = cart.find(i => i.id === product.id);
                                                 const inCartQty = inCartItem ? inCartItem.qty : 0;
@@ -6993,24 +7159,75 @@ export default function POSPage() {
                                     )}
                                 </div>
 
-                                {/* Bottom Quick Actions Bar */}
-                                <div className="p-2.5 bg-[#060b0f] border-t border-[#142226] flex items-center justify-between gap-3 shrink-0">
+                                {/* Bottom Quick Actions & Brand Dock */}
+                                <div className="px-3 py-2 bg-[#0d1218] border-t border-[#1f2937] flex items-center justify-between gap-3 shrink-0 relative">
+                                    {/* More Actions Popover */}
+                                    {showMoreActionsMenu && (
+                                        <div className="absolute bottom-full left-3 mb-2 w-60 bg-[#161d26] border border-[#2a3647] rounded-xl shadow-2xl p-1.5 z-50 space-y-1 text-xs">
+                                            <button
+                                                type="button"
+                                                onClick={() => {
+                                                    setShowMoreActionsMenu(false);
+                                                    if (!verifyPosAccess('pos_day_sales', 'Day Sales')) return;
+                                                    window.location.href = '/dashboard/sales';
+                                                }}
+                                                className="w-full px-3 py-2 rounded-lg text-left text-slate-200 hover:bg-[#1f2937] flex items-center justify-between"
+                                            >
+                                                <span>📈 Day Sales Ledger</span>
+                                                <span className="text-[10px] text-slate-400">Open →</span>
+                                            </button>
+                                            <button
+                                                type="button"
+                                                onClick={() => {
+                                                    setShowMoreActionsMenu(false);
+                                                    if (cart.length === 0) return;
+                                                    requireSupervisorAuth('Void Last Item', 'Void item authorization', () => {
+                                                        const lastItem = cart[cart.length - 1];
+                                                        if (lastItem) removeFromCart(lastItem.id);
+                                                    });
+                                                }}
+                                                className="w-full px-3 py-2 rounded-lg text-left text-rose-300 hover:bg-rose-950/50 flex items-center justify-between"
+                                            >
+                                                <span>🗑️ Void Last Cart Item</span>
+                                                <span className="text-[10px] text-rose-400">PIN</span>
+                                            </button>
+                                            <button
+                                                type="button"
+                                                onClick={() => {
+                                                    setShowMoreActionsMenu(false);
+                                                    handleToggleTaxInfo();
+                                                }}
+                                                className="w-full px-3 py-2 rounded-lg text-left text-slate-200 hover:bg-[#1f2937] flex items-center justify-between"
+                                            >
+                                                <span>🧾 Receipt Tax Display</span>
+                                                <span className={`text-[10px] font-bold ${showTaxInfo ? 'text-[#22c55e]' : 'text-amber-400'}`}>
+                                                    {showTaxInfo ? 'ON' : 'OFF'}
+                                                </span>
+                                            </button>
+                                        </div>
+                                    )}
+
                                     <div className="flex items-center gap-1.5 flex-wrap">
-                                        <span className="text-xs font-black text-[#00e676] tracking-wider uppercase mr-1">
-                                            ⚡ Quick Actions
-                                        </span>
+                                        <button
+                                            type="button"
+                                            onClick={() => setShowMoreActionsMenu(v => !v)}
+                                            className="px-2.5 py-1.5 rounded-lg text-xs font-semibold text-[#22c55e] hover:bg-[#161e29] flex items-center gap-1 transition-colors cursor-pointer"
+                                            title="Additional POS Tools"
+                                        >
+                                            <span>⚡</span>
+                                            <span>More Actions (⋮)</span>
+                                        </button>
 
                                         <button
                                             type="button"
                                             onClick={clearCart}
-                                            className="px-2.5 py-1.5 rounded-xl bg-[#0c161e] border border-[#162a2e] hover:border-[#00e676]/50 text-xs font-bold text-gray-300 hover:text-white flex items-center gap-1 transition-all"
+                                            className="px-2.5 py-1.5 rounded-lg bg-[#161d26] border border-[#253040] hover:border-[#10b981]/60 text-xs font-medium text-slate-200 hover:text-white flex items-center gap-1.5 transition-all cursor-pointer"
                                             title="Start Fresh Bill"
                                         >
-                                            <span className="text-[#00e676]">➕</span>
+                                            <span className="text-[#22c55e]">+</span>
                                             <span>New Bill</span>
                                         </button>
 
-                                        {/* My Bills Toolbar Button */}
                                         <button
                                             type="button"
                                             onClick={() => {
@@ -7018,16 +7235,24 @@ export default function POSPage() {
                                                 if (!verifyPosAccess('pos_view_my_bills', 'My Bills')) return;
                                                 window.location.href = '/dashboard/my-bills';
                                             }}
-                                            className="px-3 py-1.5 rounded-xl bg-gradient-to-r from-blue-900/50 via-indigo-900/50 to-blue-800/50 border border-blue-500/50 hover:border-blue-400 text-xs font-black text-blue-200 hover:text-white flex items-center gap-1.5 transition-all cursor-pointer shadow-md shadow-blue-950/40"
+                                            className="px-2.5 py-1.5 rounded-lg bg-[#161d26] border border-[#253040] hover:border-blue-400/60 text-xs font-medium text-slate-200 hover:text-white flex items-center gap-1.5 transition-all cursor-pointer"
                                             title="Open My Bills & Waiter Checks"
                                         >
-                                            <span className="text-sm">📋</span>
-                                            <span>My Bills</span>
-                                            {waiterUnpaidCount > 0 && (
-                                                <span className="px-1.5 py-0.2 rounded-full bg-amber-400 text-slate-900 text-[9px] font-black animate-pulse">
-                                                    {waiterUnpaidCount}
-                                                </span>
-                                            )}
+                                            <span className="text-blue-400">🧾</span>
+                                            <span>My Bills {waiterUnpaidCount > 0 ? `(${waiterUnpaidCount})` : ''}</span>
+                                        </button>
+
+                                        <button
+                                            type="button"
+                                            onClick={() => {
+                                                if (!verifyPosAccess('pos_pending_bills', 'Pending Bills & Held Orders')) return;
+                                                setShowHeldSalesModal(true);
+                                            }}
+                                            className="px-2.5 py-1.5 rounded-lg bg-[#161d26] border border-[#253040] hover:border-amber-400/60 text-xs font-medium text-slate-200 hover:text-white flex items-center gap-1.5 transition-all cursor-pointer"
+                                            title="Held Bills on Hold"
+                                        >
+                                            <span className="text-amber-400">📋</span>
+                                            <span>Pending Bills{heldSales.length > 0 ? ` (${heldSales.length})` : ''}</span>
                                         </button>
 
                                         <button
@@ -7037,35 +7262,11 @@ export default function POSPage() {
                                                 loadUnpaidOrders();
                                                 setShowRunningOrders(true);
                                             }}
-                                            className="px-2.5 py-1.5 rounded-xl bg-[#0c161e] border border-[#162a2e] hover:border-[#00e676]/50 text-xs font-bold text-gray-300 hover:text-white flex items-center gap-1 transition-all cursor-pointer"
+                                            className="px-2.5 py-1.5 rounded-lg bg-[#161d26] border border-[#253040] hover:border-[#10b981]/60 text-xs font-medium text-slate-200 hover:text-white flex items-center gap-1.5 transition-all cursor-pointer"
                                             title="View Running Orders"
                                         >
-                                            <span>📋</span>
+                                            <span className="text-indigo-400">📄</span>
                                             <span>View Bills</span>
-                                        </button>
-
-                                        <button
-                                            type="button"
-                                            onClick={() => {
-                                                if (!verifyPosAccess('pos_day_sales', 'Day Sales')) return;
-                                                window.location.href = '/dashboard/sales';
-                                            }}
-                                            className="px-2.5 py-1.5 rounded-xl bg-[#0c161e] border border-[#162a2e] hover:border-[#00e676]/50 text-xs font-bold text-gray-300 hover:text-white flex items-center gap-1 transition-all cursor-pointer"
-                                            title="Today's Sales"
-                                        >
-                                            <span className="text-[#00e676]">📈</span>
-                                            <span>Day Sales</span>
-                                        </button>
-
-                                        <button
-                                            type="button"
-                                            onClick={handleOpenEndOfDayReport}
-                                            className="group relative px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-emerald-500 via-teal-400 to-[#00e676] hover:from-emerald-400 hover:to-[#00ff88] text-slate-950 text-xs font-black flex items-center gap-2 transition-all duration-200 cursor-pointer shadow-[0_0_20px_rgba(0,230,118,0.45)] hover:shadow-[0_0_28px_rgba(0,230,118,0.75)] hover:scale-105 active:scale-95 border border-[#00e676]"
-                                            title="Open Comprehensive End of Day (EOD) Z-Audit Report"
-                                        >
-                                            <span className="text-sm drop-shadow animate-pulse">🌅</span>
-                                            <span className="tracking-wide">End of Day</span>
-                                            <span className="w-1.5 h-1.5 rounded-full bg-slate-950/70" />
                                         </button>
 
                                         <button
@@ -7075,42 +7276,33 @@ export default function POSPage() {
                                                 loadUnpaidOrders();
                                                 setShowMergeModal(true);
                                             }}
-                                            className="px-2.5 py-1.5 rounded-xl bg-[#0c161e] border border-[#162a2e] hover:border-[#00e676]/50 text-xs font-bold text-gray-300 hover:text-white flex items-center gap-1 transition-all cursor-pointer"
+                                            className="px-2.5 py-1.5 rounded-lg bg-[#161d26] border border-[#253040] hover:border-blue-400/60 text-xs font-medium text-slate-200 hover:text-white flex items-center gap-1.5 transition-all cursor-pointer"
                                             title="Merge Tables / Combine Receipts"
                                         >
-                                            <span className="text-indigo-400">🔀</span>
+                                            <span className="text-sky-400">🔀</span>
                                             <span>Merge Bills</span>
                                         </button>
 
                                         <button
                                             type="button"
-                                            onClick={() => {
-                                                if (!verifyPosAccess('pos_pending_bills', 'Pending Bills & Held Orders')) return;
-                                                setShowHeldSalesModal(true);
-                                            }}
-                                            className="px-2.5 py-1.5 rounded-xl bg-[#0c161e] border border-[#162a2e] hover:border-[#00e676]/50 text-xs font-bold text-gray-300 hover:text-white flex items-center gap-1 transition-all relative cursor-pointer"
-                                            title="Held Bills on Hold"
+                                            onClick={handleOpenEndOfDayReport}
+                                            className="px-2.5 py-1.5 rounded-lg bg-[#112822] border border-[#10b981]/40 hover:bg-[#10b981] hover:text-white text-xs font-semibold text-[#34d399] flex items-center gap-1.5 transition-all cursor-pointer"
+                                            title="Open Comprehensive End of Day (EOD) Z-Audit Report"
                                         >
-                                            <span>⏱️</span>
-                                            <span>Pending Bills</span>
-                                            {heldSales.length > 0 && (
-                                                <span className="w-4 h-4 rounded-full bg-red-600 text-white text-[9px] font-black flex items-center justify-center">
-                                                    {heldSales.length}
-                                                </span>
-                                            )}
+                                            <span>🌅</span>
+                                            <span>End of Day</span>
                                         </button>
 
                                         <button
                                             type="button"
                                             onClick={handlePrintInterimBill}
-                                            className="px-2.5 py-1.5 rounded-xl bg-[#0c161e] border border-[#162a2e] hover:border-[#00e676]/50 text-xs font-bold text-gray-300 hover:text-white flex items-center gap-1 transition-all"
+                                            className="px-2.5 py-1.5 rounded-lg bg-[#161d26] border border-[#253040] hover:border-[#10b981]/60 text-xs font-medium text-slate-200 hover:text-white flex items-center gap-1.5 transition-all cursor-pointer"
                                             title="Print Interim Customer Check [F10]"
                                         >
-                                            <span>🖨️</span>
+                                            <span className="text-slate-300">🖨️</span>
                                             <span>Print Bill</span>
                                         </button>
 
-                                        {/* 🚫 DEDICATED VOID PLACED BILL (Pending or Settled) WITH DISH STOCK RESTORATION */}
                                         <button
                                             type="button"
                                             onClick={() => {
@@ -7118,30 +7310,11 @@ export default function POSPage() {
                                                 setShowVoidBillStudio(true);
                                                 fetchVoidCandidates();
                                             }}
-                                            className="px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-red-600 via-rose-600 to-red-700 hover:from-red-500 hover:to-rose-500 active:from-red-800 active:to-rose-800 text-white text-xs font-black flex items-center gap-1.5 transition-all cursor-pointer shadow-[0_0_18px_rgba(239,68,68,0.5)] hover:shadow-[0_0_24px_rgba(239,68,68,0.8)] border border-red-400/80 hover:scale-105 active:scale-95"
-                                            title="Void Placed Bill (Pending or Paid) & Restore Kitchen Dish Stock"
-                                        >
-                                            <span className="text-sm">🚫</span>
-                                            <span>Void Bill</span>
-                                            <span className="px-1.5 py-0.5 rounded-full bg-black/40 text-amber-200 text-[9px] font-black uppercase tracking-wider">
-                                                Restore Stock ♻️
-                                            </span>
-                                        </button>
-
-                                        <button
-                                            type="button"
-                                            onClick={() => {
-                                                if (cart.length === 0) return;
-                                                requireSupervisorAuth('Void Last Item', 'Void item authorization', () => {
-                                                    const lastItem = cart[cart.length - 1];
-                                                    if (lastItem) removeFromCart(lastItem.id);
-                                                });
-                                            }}
-                                            className="px-2.5 py-1.5 rounded-xl bg-red-950/30 border border-red-500/30 hover:bg-red-900/40 text-xs font-bold text-red-400 hover:text-white flex items-center gap-1 transition-all"
-                                            title="Void Cart Item before ordering (PIN)"
+                                            className="px-2.5 py-1.5 rounded-lg bg-[#27151c] border border-rose-500/45 hover:bg-rose-600 text-rose-300 hover:text-white text-xs font-semibold flex items-center gap-1.5 transition-all cursor-pointer"
+                                            title="Void Placed Bill & Restore Kitchen Stock"
                                         >
                                             <span>🗑️</span>
-                                            <span>Void Cart Item</span>
+                                            <span>Void Bill</span>
                                         </button>
 
                                         <button
@@ -7153,137 +7326,174 @@ export default function POSPage() {
                                                     toast.success('Active order cleared');
                                                 });
                                             }}
-                                            className="px-2.5 py-1.5 rounded-xl bg-[#0c161e] border border-gray-700 hover:border-red-500 text-xs font-bold text-gray-400 hover:text-red-400 flex items-center gap-1 transition-all"
+                                            className="px-2.5 py-1.5 rounded-lg bg-[#181418] border border-rose-500/35 hover:border-rose-400 text-xs font-medium text-rose-400 hover:text-rose-200 flex items-center gap-1.5 transition-all cursor-pointer"
                                             title="Clear Order (PIN)"
                                         >
-                                            <span>❌</span>
+                                            <span>✕</span>
                                             <span>Clear Order</span>
                                         </button>
                                     </div>
 
-                                    {/* Right Footer Brand */}
-                                    <div className="hidden lg:flex items-center gap-3 text-right">
+                                    {/* Right Brand Tagline */}
+                                    <div className="hidden xl:flex items-center gap-3 text-right shrink-0">
                                         <div>
-                                            <p className="text-[11px] font-bold text-gray-400 tracking-wide">
+                                            <p className="text-[10.5px] font-medium text-slate-400 leading-tight">
                                                 Good Food • Great Service • Happy Customers
                                             </p>
-                                            <div className="flex items-center justify-end gap-1.5 mt-0.5">
-                                                <span className="text-xs">🛒</span>
-                                                <span className="text-xs font-black text-white">AlphaPlus</span>
-                                                <span className="text-xs font-black text-[#00e676]">POS</span>
+                                            <div className="flex items-center justify-end gap-1 mt-0.5 leading-tight">
+                                                {PosSvg.cartBrand}
+                                                <span className="text-[11px] font-bold text-white">AlphaPlus</span>
+                                                <span className="text-[11px] font-bold text-[#22c55e]">POS</span>
                                             </div>
                                         </div>
-                                        <div className="flex items-center gap-1 pl-3 border-l border-white/10 text-xs font-bold text-gray-400">
-                                            <span>🇰🇪</span>
-                                            <span className="text-[11px]">Proudly Kenyan ❤️</span>
+                                        <div className="pl-3 border-l border-[#253040] text-left leading-tight">
+                                            <span className="block text-[10px] font-semibold text-slate-400">Proudly</span>
+                                            <span className="block text-[10px] font-semibold text-slate-300">🇰🇪 Kenyan ❤️</span>
                                         </div>
                                     </div>
                                 </div>
                             </main>
 
-                            {/* C. RIGHT ORDER / CART PANEL */}
-                            <aside className="w-[390px] xl:w-[420px] shrink-0 bg-[#080e14] border-l border-[#142226] flex flex-col h-full">
-                                {/* Cart Header */}
-                                <div className="p-3 bg-[#0a1219] border-b border-[#142226] flex items-center justify-between">
-                                    <div className="flex items-center gap-2">
-                                        <span className="text-lg text-[#00e676]">🛒</span>
-                                        <h3 className="font-black text-white text-sm sm:text-base tracking-tight">
-                                            Current Order
+                            {/* C. RIGHT CURRENT ORDER & CHECKOUT PANEL */}
+                            <aside className="w-[360px] xl:w-[400px] shrink-0 bg-[#11161d] border-l border-[#1f2937] flex flex-col h-full">
+                                {/* Cart Panel Header */}
+                                <div className="px-4 py-3 border-b border-[#1f2937] flex items-center justify-between relative">
+                                    <div className="flex items-center gap-2 min-w-0">
+                                        <h3
+                                            onClick={() => setShowMoveTableModal(true)}
+                                            className="font-bold text-white text-sm tracking-tight truncate cursor-pointer hover:text-[#34d399] transition-colors"
+                                            title="Click to change Table"
+                                        >
+                                            Current Order - {tableNo ? `Table ${tableNo}` : (orderType === 'takeaway' ? 'Takeout' : orderType === 'room_service' ? 'Room Service' : 'Walk-in')}
                                         </h3>
                                         {cart.length > 0 && (
-                                            <span className="px-2 py-0.5 rounded-full text-[10px] font-black bg-[#00e676] text-black">
-                                                {cart.reduce((sum, item) => sum + item.qty, 0)} items
+                                            <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-[#10b981]/20 text-[#34d399] border border-[#10b981]/40 shrink-0">
+                                                {cart.reduce((sum, item) => sum + item.qty, 0)}
                                             </span>
                                         )}
                                     </div>
 
-                                    <div className="flex items-center gap-1.5">
-                                        <span className="px-2.5 py-1 rounded-lg text-xs font-bold bg-[#132029] text-gray-300 border border-white/5">
-                                            {orderType === 'dine_in' ? 'Dine-In' : orderType === 'takeaway' ? 'Takeout' : orderType === 'room_service' ? 'Room' : 'Delivery'}
-                                        </span>
-                                        <button
-                                            type="button"
-                                            onClick={() => setShowMoveTableModal(true)}
-                                            className="px-2.5 py-1 rounded-lg text-xs font-extrabold text-[#00e676] bg-[#00e676]/10 border border-[#00e676]/40 hover:bg-[#00e676]/20 transition-all font-mono"
-                                        >
-                                            {tableNo ? `Table ${tableNo}` : 'Table 04'}
-                                        </button>
-                                    </div>
+                                    <button
+                                        type="button"
+                                        onClick={() => setShowCartOptionsMenu(v => !v)}
+                                        className="w-7 h-7 rounded-lg hover:bg-[#1a222d] text-slate-400 hover:text-white flex items-center justify-center transition-colors font-bold"
+                                        title="Order Options & Controls"
+                                    >
+                                        •••
+                                    </button>
+
+                                    {showCartOptionsMenu && (
+                                        <div className="absolute right-3 top-full mt-1 w-52 bg-[#161d26] border border-[#2a3647] rounded-xl shadow-2xl p-1.5 z-50 space-y-1 text-xs">
+                                            <button
+                                                type="button"
+                                                onClick={() => { setShowCartOptionsMenu(false); setShowMoveTableModal(true); }}
+                                                className="w-full px-3 py-1.5 rounded-lg text-left text-slate-200 hover:bg-[#1f2937]"
+                                            >
+                                                🪑 Change / Select Table
+                                            </button>
+                                            <button
+                                                type="button"
+                                                onClick={() => { setShowCartOptionsMenu(false); setEditingItemId(cart[0]?.id || null); if (cart[0]) setShowNotesModal(true); else toast('Add an item first to attach dish notes'); }}
+                                                className="w-full px-3 py-1.5 rounded-lg text-left text-slate-200 hover:bg-[#1f2937]"
+                                            >
+                                                📝 Kitchen Item Notes
+                                            </button>
+                                            <button
+                                                type="button"
+                                                onClick={() => { handleScrollPressStart('cyber_cart', 'up'); setTimeout(stopContinuousScroll, 150); }}
+                                                className="w-full px-3 py-1.5 rounded-lg text-left text-slate-200 hover:bg-[#1f2937]"
+                                            >
+                                                ▲ Scroll Cart Up
+                                            </button>
+                                            <button
+                                                type="button"
+                                                onClick={() => { handleScrollPressStart('cyber_cart', 'down'); setTimeout(stopContinuousScroll, 150); }}
+                                                className="w-full px-3 py-1.5 rounded-lg text-left text-slate-200 hover:bg-[#1f2937]"
+                                            >
+                                                ▼ Scroll Cart Down
+                                            </button>
+                                            <button
+                                                type="button"
+                                                onClick={() => { setShowCartOptionsMenu(false); clearCart(); }}
+                                                className="w-full px-3 py-1.5 rounded-lg text-left text-rose-400 hover:bg-rose-950/40"
+                                            >
+                                                🗑️ Clear Cart
+                                            </button>
+                                        </div>
+                                    )}
                                 </div>
 
-                                {/* SUPER PREMIUM CART SCROLL STRIP (Yellow Line 2) */}
-                                <div className="px-3 py-1.5 bg-gradient-to-r from-[#09131a] via-[#0d1c25] to-[#09131a] border-b border-[#142226] flex items-center justify-between shadow-inner">
-                                    <div className="flex items-center gap-1.5">
-                                        <span className="w-2 h-2 rounded-full bg-[#00e676] animate-pulse"></span>
-                                        <span className="text-[11px] font-black text-gray-200 uppercase tracking-wider flex items-center gap-1">
-                                            <span>🛒</span> Cart Items Scroll
-                                        </span>
-                                    </div>
-
-                                    <div className="flex items-center gap-1.5">
-                                        {/* Cart Up Button */}
-                                        <button
-                                            type="button"
-                                            onMouseDown={() => handleScrollPressStart('cyber_cart', 'up')}
-                                            onMouseUp={stopContinuousScroll}
-                                            onMouseLeave={stopContinuousScroll}
-                                            onTouchStart={() => handleScrollPressStart('cyber_cart', 'up')}
-                                            onTouchEnd={stopContinuousScroll}
-                                            className="group px-3 py-1 rounded-xl bg-gradient-to-b from-[#18303d] via-[#11242e] to-[#0a161d] hover:from-[#204052] hover:to-[#0e1f29] text-white border border-emerald-500/50 hover:border-emerald-400 active:scale-95 transition-all flex items-center gap-1.5 shadow-[0_2px_8px_rgba(0,0,0,0.5)] hover:shadow-[0_0_12px_rgba(0,230,118,0.35)] cursor-pointer select-none"
-                                            title="Scroll cart items up (Tap or Hold)"
-                                        >
-                                            <div className="w-4 h-4 rounded-md bg-emerald-500/20 border border-emerald-400/50 flex items-center justify-center text-emerald-400 group-hover:bg-emerald-400 group-hover:text-black transition-colors">
-                                                <svg className="w-3 h-3 fill-current" viewBox="0 0 20 20">
-                                                    <path d="M10 4l6 8H4z" />
-                                                </svg>
-                                            </div>
-                                            <span className="text-[10px] font-black uppercase tracking-wider text-gray-100 group-hover:text-emerald-300">
-                                                Up
+                                {/* DOCKED M-PESA PAYMENTS LIVE FEED CARD */}
+                                {!isWaiterUser && (
+                                    <div className="mx-3 mt-2.5 bg-[#161d26] border border-[#253040] rounded-xl p-2.5 shrink-0">
+                                        <div className="flex items-center justify-between mb-1.5">
+                                            <span className="text-xs font-semibold text-slate-200 flex items-center gap-1.5">
+                                                M-Pesa Payments
                                             </span>
-                                        </button>
-
-                                        {/* Cart Down Button */}
-                                        <button
-                                            type="button"
-                                            onMouseDown={() => handleScrollPressStart('cyber_cart', 'down')}
-                                            onMouseUp={stopContinuousScroll}
-                                            onMouseLeave={stopContinuousScroll}
-                                            onTouchStart={() => handleScrollPressStart('cyber_cart', 'down')}
-                                            onTouchEnd={stopContinuousScroll}
-                                            className="group px-3 py-1 rounded-xl bg-gradient-to-b from-[#18303d] via-[#11242e] to-[#0a161d] hover:from-[#204052] hover:to-[#0e1f29] text-white border border-emerald-500/50 hover:border-emerald-400 active:scale-95 transition-all flex items-center gap-1.5 shadow-[0_2px_8px_rgba(0,0,0,0.5)] hover:shadow-[0_0_12px_rgba(0,230,118,0.35)] cursor-pointer select-none"
-                                            title="Scroll cart items down (Tap or Hold)"
-                                        >
-                                            <div className="w-4 h-4 rounded-md bg-emerald-500/20 border border-emerald-400/50 flex items-center justify-center text-emerald-400 group-hover:bg-emerald-400 group-hover:text-black transition-colors">
-                                                <svg className="w-3 h-3 fill-current" viewBox="0 0 20 20">
-                                                    <path d="M10 16l6-8H4z" />
-                                                </svg>
-                                            </div>
-                                            <span className="text-[10px] font-black uppercase tracking-wider text-gray-100 group-hover:text-emerald-300">
-                                                Down
+                                            <span className="flex items-center gap-1 text-[10px] text-[#22c55e] font-medium">
+                                                <span className="w-1.5 h-1.5 rounded-full bg-[#22c55e] animate-pulse" />
+                                                C2B Live
                                             </span>
-                                        </button>
+                                        </div>
+
+                                        {incomingC2BTxs.filter(t => !dismissedC2BIds.includes(t.id)).length > 0 ? (
+                                            <div className="space-y-1.5 max-h-[120px] overflow-y-auto pos-dark-scroll">
+                                                {incomingC2BTxs.filter(t => !dismissedC2BIds.includes(t.id)).map(tx => (
+                                                    <div
+                                                        key={tx.id}
+                                                        className="bg-[#122620] border border-[#10b981]/35 rounded-lg p-2 flex items-center justify-between gap-2"
+                                                    >
+                                                        <div className="flex items-center gap-2 min-w-0">
+                                                            <div className="w-7 h-7 rounded-md bg-[#10b981]/20 border border-[#10b981]/40 flex items-center justify-center text-[#34d399] text-xs shrink-0">
+                                                                📱
+                                                            </div>
+                                                            <div className="min-w-0 leading-tight">
+                                                                <p className="text-[11px] font-bold text-slate-100 truncate">
+                                                                    C2B M-PESA RECEIVED: KSh {Number(tx.amount).toLocaleString()}
+                                                                </p>
+                                                                <p className="text-[10px] text-slate-400 truncate mt-0.5">
+                                                                    from: <span className="text-slate-200 font-medium">{tx.customer_name || tx.mpesa_receipt || 'Customer'}</span>
+                                                                </p>
+                                                            </div>
+                                                        </div>
+                                                        <div className="flex items-center gap-1 shrink-0">
+                                                            <button
+                                                                type="button"
+                                                                onClick={() => handleAttachC2BToBill(tx)}
+                                                                className="px-2.5 py-1 bg-[#1e2631] hover:bg-[#10b981] text-slate-100 hover:text-white border border-slate-600 hover:border-[#10b981] rounded-md text-[10.5px] font-semibold transition-all cursor-pointer whitespace-nowrap"
+                                                            >
+                                                                Attach to Bill
+                                                            </button>
+                                                            <button
+                                                                type="button"
+                                                                onClick={() => setDismissedC2BIds(prev => [...prev, tx.id])}
+                                                                className="w-5 h-5 rounded text-slate-400 hover:text-white hover:bg-white/10 text-[10px] flex items-center justify-center"
+                                                                title="Dismiss"
+                                                            >
+                                                                ✕
+                                                            </button>
+                                                        </div>
+                                                    </div>
+                                                ))}
+                                            </div>
+                                        ) : (
+                                            <div className="bg-[#121820] border border-[#1e2734] rounded-lg px-2.5 py-1.5 flex items-center justify-between text-[11px] text-slate-400">
+                                                <span>Awaiting incoming M-Pesa C2B transfers...</span>
+                                                <span className="text-[10px] font-mono text-slate-500">Paybill / Till</span>
+                                            </div>
+                                        )}
                                     </div>
-                                </div>
+                                )}
 
-                                {/* Cart Items Table Header */}
-                                <div className="px-3 py-1.5 bg-[#060b0f] border-b border-[#142226] text-[10px] font-extrabold text-gray-400 uppercase tracking-wider flex items-center gap-2">
-                                    <span className="w-4 text-center">#</span>
-                                    <span className="flex-1">Item</span>
-                                    <span className="w-16 text-center">Qty</span>
-                                    <span className="w-14 text-right">Price</span>
-                                    <span className="w-14 text-right">Total</span>
-                                    <span className="w-7 text-center"></span>
-                                </div>
-
-                                {/* Cart Items List */}
-                                <div ref={cyberCartListRef} className="flex-1 overflow-y-auto p-2.5 space-y-1.5 scroll-smooth">
+                                {/* Cart Items List / Empty State */}
+                                <div ref={cyberCartListRef} className="flex-1 overflow-y-auto px-3 py-2 space-y-1.5 pos-dark-scroll scroll-smooth">
                                     {cart.length === 0 ? (
-                                        <div className="flex flex-col items-center justify-center h-full text-gray-500 gap-2 py-12">
-                                            <div className="w-16 h-16 rounded-2xl bg-white/5 flex items-center justify-center text-3xl">
-                                                🛒
+                                        <div className="flex flex-col items-center justify-center h-full text-slate-400 gap-2 py-8">
+                                            <div className="w-12 h-12 rounded-xl bg-[#1a222d] border border-[#263140] flex items-center justify-center">
+                                                {PosSvg.cartEmpty}
                                             </div>
-                                            <p className="font-bold text-sm text-gray-400">Cart is empty</p>
-                                            <p className="text-xs text-gray-500">Tap dishes on the menu to add to order</p>
+                                            <p className="font-semibold text-xs text-slate-300 mt-1">Cart is empty</p>
+                                            <p className="text-[11px] text-slate-500">Tap dishes on the menu to add to order</p>
                                         </div>
                                     ) : (
                                         cart.map((item, idx) => (
@@ -7306,94 +7516,108 @@ export default function POSPage() {
                                     )}
                                 </div>
 
-                                {/* Financial Summary & Total */}
-                                <div className="p-3 bg-[#0a1219] border-t border-[#142226] space-y-2">
-                                    <div className="space-y-1 text-xs font-semibold text-gray-400">
-                                        <div className="flex justify-between">
+                                {/* Bottom Totals, Primary Actions & Payment Method Row */}
+                                <div className="p-3 bg-[#0f141b] border-t border-[#1f2937] space-y-2 shrink-0">
+                                    <div className="space-y-1 text-xs">
+                                        <div className="flex justify-between items-center text-slate-400">
                                             <span>Subtotal</span>
-                                            <span className="font-mono text-white">KSh {subtotal.toFixed(2)}</span>
+                                            <span className="font-semibold text-slate-100 tabular-nums">KSh {subtotal.toFixed(2)}</span>
                                         </div>
-                                        <div className="flex justify-between items-center text-emerald-400">
+                                        <div className="flex justify-between items-center text-amber-400/90">
                                             <button
                                                 type="button"
                                                 onClick={() => handleApplyCartDiscount(10)}
-                                                className="hover:underline flex items-center gap-1 text-[11px]"
+                                                className="hover:underline flex items-center gap-1.5 text-xs text-slate-300 cursor-pointer"
                                             >
-                                                <span>🏷️</span> Discount {totalDiscount > 0 ? `(Ksh ${totalDiscount.toLocaleString()})` : ''}
+                                                <span className="text-amber-400">🏷️</span>
+                                                <span>Discount {totalDiscount > 0 ? `(Ksh ${totalDiscount.toLocaleString()})` : ''}</span>
                                             </button>
-                                            <span className="font-mono">
+                                            <span className="font-semibold text-[#22c55e] tabular-nums">
                                                 -KSh {totalDiscount.toFixed(2)}
                                             </span>
                                         </div>
-                                        <div className="flex justify-between items-center">
-                                            <span className="flex items-center gap-1">
-                                                <span>%</span> VAT (16%)
+                                        <div className="flex justify-between items-center text-slate-400">
+                                            <span className="flex items-center gap-1.5">
+                                                <span className="text-slate-500">%</span>
+                                                <span>VAT (16%)</span>
                                             </span>
-                                            <span className="font-mono text-white">
-                                                KSh {Math.round(vatAmount || (subtotal * 0.16)).toLocaleString('en-KE', { minimumFractionDigits: 2 })}
+                                            <span className="font-semibold text-slate-200 tabular-nums">
+                                                KSh {(cart.length > 0 ? vatAmount : 0).toLocaleString('en-KE', { minimumFractionDigits: 2 })}
                                             </span>
                                         </div>
-                                        <div className="flex justify-between items-center text-gray-500">
-                                            <span>🧾 Service Charge</span>
-                                            <span className="font-mono">KSh 0.00</span>
+                                        <div className="flex justify-between items-center text-slate-400">
+                                            <span className="flex items-center gap-1.5">
+                                                <span className="text-slate-500">🧾</span>
+                                                <span>Service Charge</span>
+                                            </span>
+                                            <span className="font-medium text-slate-300 tabular-nums">KSh 0.00</span>
                                         </div>
                                     </div>
 
-                                    {/* Total Emerald Wallet Card */}
-                                    <div className="p-3 rounded-xl bg-[#0a2318] border border-[#00e676]/40 flex items-center justify-between shadow-inner">
-                                        <div className="flex items-center gap-2">
-                                            <div className="w-8 h-8 rounded-lg bg-[#00e676]/20 border border-[#00e676]/40 flex items-center justify-center text-base text-[#00e676]">
-                                                💳
+                                    {/* Emerald Gradient Total Card */}
+                                    <div className="p-3 rounded-xl bg-gradient-to-r from-[#132b25] via-[#13382e] to-[#112621] border border-[#10b981]/35 flex items-center justify-between">
+                                        <div className="flex items-center gap-2.5">
+                                            <div className="w-8 h-8 rounded-lg bg-[#10b981]/20 border border-[#10b981]/40 flex items-center justify-center text-[#34d399]">
+                                                <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                                                    <path strokeLinecap="round" strokeLinejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
+                                                </svg>
                                             </div>
                                             <div>
-                                                <p className="text-[10px] font-black text-gray-400 uppercase tracking-wider leading-none">
-                                                    Total Amount
+                                                <p className="text-[10px] font-bold text-slate-300 uppercase tracking-wider leading-none">
+                                                    TOTAL AMOUNT
                                                 </p>
-                                                <p className="text-[11px] text-[#00e676] font-bold mt-0.5 leading-none">
-                                                    {cart.length} item(s) in check
+                                                <p className="text-[10.5px] text-slate-400 font-medium mt-1 leading-none">
+                                                    {cart.reduce((s, i) => s + i.qty, 0)} item(s) in check
                                                 </p>
                                             </div>
                                         </div>
                                         <div className="text-right">
-                                            <span className="text-2xl sm:text-3xl font-black text-[#00e676] font-mono tracking-tight leading-none">
+                                            <span className="text-xl sm:text-2xl font-bold text-white tracking-tight leading-none tabular-nums">
                                                 KSh {total.toFixed(2)}
                                             </span>
                                         </div>
                                     </div>
 
-                                    {/* 4 Super Hot Action Buttons: Hold, KOT, Bill, Pay (Matching Classic Theme Functions) */}
-                                    <div className="grid grid-cols-4 gap-2 pt-1">
+                                    {/* 4 Primary Action Row: Hold, KOT, Bill, PAY */}
+                                    <div className="grid grid-cols-4 gap-2 pt-0.5">
                                         <button
                                             type="button"
-                                            onClick={() => cart.length > 0 && setShowHoldModal(true)}
-                                            disabled={cart.length === 0}
-                                            className="py-3 bg-amber-950/40 hover:bg-amber-600 active:scale-95 text-amber-300 hover:text-white rounded-xl text-xs font-black transition-all flex flex-col items-center justify-center gap-1 border border-amber-500/30 hover:border-amber-400 disabled:opacity-40 disabled:cursor-not-allowed shadow-sm"
+                                            onClick={() => cart.length > 0 ? setShowHoldModal(true) : toast('Add items to hold an order')}
+                                            className="py-2.5 bg-[#171e28] hover:bg-[#1e2734] active:scale-95 text-amber-400 rounded-xl text-xs font-semibold transition-all flex flex-col items-center justify-center gap-1 border border-[#263140] cursor-pointer"
                                             title="Hold Order [F3]"
                                         >
-                                            <span className="text-base">📋</span>
-                                            <span className="tracking-wide">Hold [F3]</span>
+                                            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+                                                <path strokeLinecap="round" strokeLinejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                            </svg>
+                                            <span>Hold [F3]</span>
                                         </button>
 
                                         <button
                                             type="button"
-                                            onClick={sendToKitchen}
-                                            disabled={cart.length === 0}
-                                            className="py-3 bg-indigo-950/40 hover:bg-indigo-600 active:scale-95 text-indigo-300 hover:text-white rounded-xl text-xs font-black transition-all flex flex-col items-center justify-center gap-1 border border-indigo-500/30 hover:border-indigo-400 disabled:opacity-40 disabled:cursor-not-allowed shadow-sm"
+                                            onClick={() => {
+                                                if (cart.length === 0) { toast('Add dishes to send KOT'); return; }
+                                                sendToKitchen();
+                                            }}
+                                            className="py-2.5 bg-[#171e28] hover:bg-[#1e2734] active:scale-95 text-indigo-400 rounded-xl text-xs font-semibold transition-all flex flex-col items-center justify-center gap-1 border border-[#263140] cursor-pointer"
                                             title="Send to Kitchen KDS [F9]"
                                         >
-                                            <span className="text-base">🍳</span>
-                                            <span className="tracking-wide">KOT [F9]</span>
+                                            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
+                                                <path strokeLinecap="round" strokeLinejoin="round" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
+                                            </svg>
+                                            <span>KOT [F9]</span>
                                         </button>
 
                                         <button
                                             type="button"
-                                            onClick={handlePrintInterimBill}
-                                            disabled={cart.length === 0}
-                                            className="py-3 bg-teal-950/40 hover:bg-teal-600 active:scale-95 text-teal-300 hover:text-white rounded-xl text-xs font-black transition-all flex flex-col items-center justify-center gap-1 border border-teal-500/30 hover:border-teal-400 disabled:opacity-40 disabled:cursor-not-allowed shadow-sm"
+                                            onClick={() => {
+                                                if (cart.length === 0) { toast('Add dishes to print guest bill'); return; }
+                                                handlePrintInterimBill();
+                                            }}
+                                            className="py-2.5 bg-[#171e28] hover:bg-[#1e2734] active:scale-95 text-teal-400 rounded-xl text-xs font-semibold transition-all flex flex-col items-center justify-center gap-1 border border-[#263140] cursor-pointer"
                                             title="Print Customer Interim Check [F10]"
                                         >
-                                            <span className="text-base">🧾</span>
-                                            <span className="tracking-wide">Bill [F10]</span>
+                                            {PosSvg.billsRail}
+                                            <span>Bill [F10]</span>
                                         </button>
 
                                         <button
@@ -7407,17 +7631,18 @@ export default function POSPage() {
                                                 setPaymentInitialMethod('cash');
                                                 setShowPayment(true);
                                             }}
-                                            disabled={cart.length === 0}
-                                            className="py-3 bg-[#00e676] hover:bg-[#00c853] active:scale-95 text-black rounded-xl text-xs font-black transition-all flex flex-col items-center justify-center gap-1 shadow-[0_0_20px_rgba(0,230,118,0.4)] disabled:opacity-40 disabled:cursor-not-allowed border border-[#00e676] cursor-pointer"
+                                            className="py-2.5 bg-[#10b981] hover:bg-[#059669] active:scale-95 text-white rounded-xl text-xs font-bold transition-all flex flex-col items-center justify-center gap-1 shadow-md shadow-emerald-950/60 border border-[#34d399]/30 cursor-pointer"
                                             title="Open Payment Dialog [F12]"
                                         >
-                                            <span className="text-base">💳</span>
-                                            <span className="tracking-wide uppercase">Pay [F12]</span>
+                                            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                                                <path strokeLinecap="round" strokeLinejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
+                                            </svg>
+                                            <span className="uppercase">PAY [F12]</span>
                                         </button>
                                     </div>
 
-                                    {/* Quick Tender Tiles: M-Pesa, Cash, Card, Credit, Split */}
-                                    <div className="grid grid-cols-5 gap-1.5 pt-1">
+                                    {/* 5 Quick Tender Tiles: M-Pesa, Cash, Card, Credit, Split */}
+                                    <div className="grid grid-cols-5 gap-1.5">
                                         <button
                                             type="button"
                                             onClick={() => {
@@ -7426,11 +7651,11 @@ export default function POSPage() {
                                                 setPaymentInitialMethod('mpesa');
                                                 setShowPayment(true);
                                             }}
-                                            className="py-2 bg-[#0c161e] border border-[#162a2e] hover:border-[#00e676]/60 rounded-xl flex flex-col items-center justify-center gap-0.5 transition-all text-gray-300 hover:text-white"
+                                            className="py-2 bg-[#161d26] border border-[#253040] hover:border-[#10b981]/60 rounded-xl flex flex-col items-center justify-center gap-0.5 transition-all text-slate-300 hover:text-white cursor-pointer"
                                             title="Safaricom M-Pesa"
                                         >
-                                            <span className="text-sm text-[#00e676]">📱</span>
-                                            <span className="text-[10px] font-bold">M-Pesa</span>
+                                            <span className="text-xs text-[#22c55e]">📱</span>
+                                            <span className="text-[10.5px] font-semibold">M-Pesa</span>
                                         </button>
 
                                         <button
@@ -7441,11 +7666,11 @@ export default function POSPage() {
                                                 setPaymentInitialMethod('cash');
                                                 setShowPayment(true);
                                             }}
-                                            className="py-2 bg-[#0c161e] border border-[#162a2e] hover:border-[#00e676]/60 rounded-xl flex flex-col items-center justify-center gap-0.5 transition-all text-gray-300 hover:text-white"
+                                            className="py-2 bg-[#161d26] border border-[#253040] hover:border-[#10b981]/60 rounded-xl flex flex-col items-center justify-center gap-0.5 transition-all text-slate-300 hover:text-white cursor-pointer"
                                             title="Cash Settle"
                                         >
-                                            <span className="text-sm text-[#00e676]">💵</span>
-                                            <span className="text-[10px] font-bold">Cash</span>
+                                            <span className="text-xs text-[#22c55e]">💵</span>
+                                            <span className="text-[10.5px] font-semibold">Cash</span>
                                         </button>
 
                                         <button
@@ -7455,11 +7680,11 @@ export default function POSPage() {
                                                 setPaymentInitialMethod('card');
                                                 setShowPayment(true);
                                             }}
-                                            className="py-2 bg-[#0c161e] border border-[#162a2e] hover:border-[#00e676]/60 rounded-xl flex flex-col items-center justify-center gap-0.5 transition-all text-gray-300 hover:text-white"
+                                            className="py-2 bg-[#161d26] border border-[#253040] hover:border-[#10b981]/60 rounded-xl flex flex-col items-center justify-center gap-0.5 transition-all text-slate-300 hover:text-white cursor-pointer"
                                             title="Credit / Debit Card (PDQ)"
                                         >
-                                            <span className="text-sm text-[#00e676]">💳</span>
-                                            <span className="text-[10px] font-bold">Card</span>
+                                            <span className="text-xs text-sky-400">💳</span>
+                                            <span className="text-[10.5px] font-semibold">Card</span>
                                         </button>
 
                                         <button
@@ -7469,11 +7694,11 @@ export default function POSPage() {
                                                 setPaymentInitialMethod('credit');
                                                 setShowPayment(true);
                                             }}
-                                            className="py-2 bg-[#0c161e] border border-[#162a2e] hover:border-[#00e676]/60 rounded-xl flex flex-col items-center justify-center gap-0.5 transition-all text-gray-300 hover:text-white"
+                                            className="py-2 bg-[#161d26] border border-[#253040] hover:border-[#10b981]/60 rounded-xl flex flex-col items-center justify-center gap-0.5 transition-all text-slate-300 hover:text-white cursor-pointer"
                                             title="Credit / Debtor Account"
                                         >
-                                            <span className="text-sm text-[#00e676]">📋</span>
-                                            <span className="text-[10px] font-bold">Credit</span>
+                                            <span className="text-xs text-purple-400">📋</span>
+                                            <span className="text-[10.5px] font-semibold">Credit</span>
                                         </button>
 
                                         <button
@@ -7482,11 +7707,11 @@ export default function POSPage() {
                                                 if (cart.length === 0) { toast.error('Please add dishes to cart first'); return; }
                                                 setShowSplitModal(true);
                                             }}
-                                            className="py-2 bg-[#0c161e] border border-[#162a2e] hover:border-[#00e676]/60 rounded-xl flex flex-col items-center justify-center gap-0.5 transition-all text-gray-300 hover:text-white"
+                                            className="py-2 bg-[#161d26] border border-[#253040] hover:border-[#10b981]/60 rounded-xl flex flex-col items-center justify-center gap-0.5 transition-all text-slate-300 hover:text-white cursor-pointer"
                                             title="Split Bill (Equal or Items)"
                                         >
-                                            <span className="text-sm text-amber-400">✂️</span>
-                                            <span className="text-[10px] font-bold">Split</span>
+                                            <span className="text-xs text-amber-400">✂️</span>
+                                            <span className="text-[10.5px] font-semibold">Split</span>
                                         </button>
                                     </div>
                                 </div>
@@ -8495,8 +8720,8 @@ export default function POSPage() {
                     </div>
                 )}
 
-                {/* Floating Real-Time Safaricom M-Pesa C2B Toast Watchdog (Cashier & Admin only, hidden for Waiters) */}
-                {!isWaiterUser && incomingC2BTxs.filter(t => !dismissedC2BIds.includes(t.id)).length > 0 && (
+                {/* Floating Real-Time Safaricom M-Pesa C2B Toast Watchdog (Classic mode only; Cyber mode renders docked M-Pesa Payments card) */}
+                {!isWaiterUser && (posTheme as string) !== 'cyber' && incomingC2BTxs.filter(t => !dismissedC2BIds.includes(t.id)).length > 0 && (
                     <div className="fixed top-20 right-6 z-[999] max-w-md w-full space-y-2 pointer-events-auto animate-in slide-in-from-top-4 duration-200">
                         {incomingC2BTxs.filter(t => !dismissedC2BIds.includes(t.id)).map(tx => (
                             <div key={tx.id} className="p-4 bg-gradient-to-r from-emerald-600 via-teal-700 to-green-800 text-white rounded-3xl shadow-2xl border-2 border-white/50 flex items-center justify-between gap-3 backdrop-blur-xl">

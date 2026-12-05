@@ -503,3 +503,30 @@ input.login-input::placeholder {
 .animate-rise {
   animation: riseIn .35s ease-out both;
 }
+
+/* ============================================
+   DARK TERMINAL POS SCROLLBARS
+   ============================================ */
+.pos-dark-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.pos-dark-scroll::-webkit-scrollbar-track {
+  background: #0d1218;
+  border-radius: 9999px;
+}
+
+.pos-dark-scroll::-webkit-scrollbar-thumb {
+  background: #2b3748;
+  border-radius: 9999px;
+}
+
+.pos-dark-scroll::-webkit-scrollbar-thumb:hover {
+  background: #3d4d63;
+}
+
+.pos-dark-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #2b3748 #0d1218;
+}
