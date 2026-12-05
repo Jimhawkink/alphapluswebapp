@@ -530,3 +530,30 @@ input.login-input::placeholder {
   scrollbar-width: thin;
   scrollbar-color: #2b3748 #0d1218;
 }
+
+/* ============================================
+   CLASSIC LIGHT POS SCROLLBARS
+   ============================================ */
+.pos-light-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.pos-light-scroll::-webkit-scrollbar-track {
+  background: #e2e8f0;
+  border-radius: 9999px;
+}
+
+.pos-light-scroll::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 9999px;
+}
+
+.pos-light-scroll::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+.pos-light-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #94a3b8 #e2e8f0;
+}
